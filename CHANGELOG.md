@@ -1,6 +1,5 @@
 # Changelog
 
-## v3 (this release): revision of the v2 research prototype
 
 Privacy and retention
 - Input rows and the cleaned table are not written by default. `--keep-rows` and a dashboard checkbox opt in.
@@ -37,6 +36,3 @@ Cleanup
   superseded documentation and diagrams, Python caches.
 - Added: `.gitignore`, `requirements-ai.txt`, `.streamlit/config.toml` (upload limit), one README, and the docs listed in README.
 
-## v2 (previous release)
-Purpose-taint propagation, runtime lineage, policy-version replay, held-out protocol with 14 then 15 families. Kept unchanged
-in its original folder; not part of this release.
