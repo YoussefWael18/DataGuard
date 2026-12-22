@@ -1,0 +1,40 @@
+# Operations for the penguins bundle. "target" is the model's outcome column; it must be declared.
+operations:
+  - operation_id: species_mass_report
+    dataset_id: palmer_penguins
+    kind: report
+    operation_purpose: body-size analysis
+    fields_used: [species, island, body_mass_g, flipper_length_mm]
+    group_by: species
+    output_asset: species_mass_table
+    feature_asset: penguin_features
+    downstream_chain: [species_mass_dashboard]
+
+  - operation_id: body_mass_model
+    dataset_id: palmer_penguins
+    kind: model
+    operation_purpose: ecological research
+    fields_used: [flipper_length_mm, bill_length_mm, bill_depth_mm]
+    target: body_mass_g
+    output_asset: body_mass_model_out
+    feature_asset: penguin_model_features
+    downstream_chain: [ecology_report]
+
+  - operation_id: island_segmentation
+    dataset_id: palmer_penguins
+    kind: segmentation
+    operation_purpose: morphometric reporting
+    fields_used: [bill_length_mm, flipper_length_mm, body_mass_g]
+    output_asset: island_segments
+    feature_asset: segment_features
+    downstream_chain: [morphometrics_export]
+
+  - operation_id: penguin_ad_targeting_model
+    dataset_id: palmer_penguins
+    kind: model
+    operation_purpose: advertising targeting
+    fields_used: [species, island]
+    target: body_mass_g
+    output_asset: ad_targeting_model_out
+    feature_asset: ad_features
+    downstream_chain: [ad_dashboard]

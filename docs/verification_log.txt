@@ -1,0 +1,31 @@
+$ python -m pytest -q -rs
+........................................................................ [ 75%]
+...............................................                          [100%]
+191 passed in 5.34s
+$ python app.py generate
+Wrote 1000 synthetic rows to data/raw/customer_support_data.csv
+SHA-256: 035980607055d4a6c47baa77ab05e67f73e9976c6a959e834493bbf11ba78ab2
+035980607055d4a6c47baa77ab05e67f73e9976c6a959e834493bbf11ba78ab2  data/raw/customer_support_data.csv
+$ python app.py run
+Bundle customer_support · run final-support-1: ok · decisions {'support_performance_report': 'PASS', 'advertising_model_training': 'FAIL', 'customer_segmentation_analysis': 'WARN'}
+Folder: outputs/runs/final-support-1/ · no row values stored (default)
+$ python app.py run --bundle penguins --run-id final-penguins-1
+Bundle penguins · run final-penguins-1: ok · decisions {'species_mass_report': 'PASS', 'body_mass_model': 'PASS', 'island_segmentation': 'PASS', 'penguin_ad_targeting_model': 'FAIL'}
+Folder: outputs/runs/final-penguins-1/ · no row values stored (default)
+$ python app.py run --bundle penguins --run-id final-penguins-2 --advisor
+Bundle penguins · run final-penguins-2: ok · decisions {'species_mass_report': 'PASS', 'body_mass_model': 'PASS', 'island_segmentation': 'PASS', 'penguin_ad_targeting_model': 'FAIL'}
+Folder: outputs/runs/final-penguins-2/ · no row values stored (default)
+$ python app.py run --bundle penguins --run-id final-penguins-1  (expect refusal)
+Not run: run final-penguins-1 already exists; refusing to overwrite it. Choose a new --run-id.
+exit=2
+$ python app.py journal-eval
+Held-out protocol: manifest 89b5a0b4e68b14c7…, final split 360 cases
+Proposed decision accuracy 1.000; false-allow 0/301. Regression on a same-author set: see report.
+Report: outputs/journal_evaluation/report.md  ·  metrics: outputs/journal_evaluation/metrics.json
+$ python app.py demo
+demo exit=0
+Replays matching: 30/30
+Full report: outputs/evaluation/evaluation_report.md
+$ dashboard headless render (both bundles)
+exceptions: []
+exceptions after penguins: []

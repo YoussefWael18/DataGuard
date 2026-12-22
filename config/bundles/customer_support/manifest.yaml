@@ -1,0 +1,19 @@
+# Dataset manifest: what the dataset is and what it was approved for.
+dataset_id: customer_support_data
+version: "1.0"
+source: synthetic
+owner: support_team
+approved_purpose: improve customer support quality and measure service performance
+allowed_uses:
+  - support analytics
+  - response-time analysis
+  - resolution-time analysis
+  - customer-satisfaction reporting
+forbidden_uses:
+  - advertising targeting
+  - selling customer profiles
+  - employee surveillance
+sensitive_fields:
+  - email
+  - phone
+  - customer_id

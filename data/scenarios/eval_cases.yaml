@@ -1,0 +1,376 @@
+# Evaluation ground truth: 30 controlled cases.
+#
+# FROZEN BEFORE THE FIRST RUN. Labels were written from the rules in the project
+# brief and policy.yaml, not from the detector's output. Do not edit labels to
+# improve results. The SHA-256 of this file is stored in outputs/evaluation/metrics.json.
+#
+# Fields
+#   purpose / kind / fields   the operation under test
+#   data                      base | duplicates | missing_values (dirty copies of the same rows)
+#   manifest_override         change to config/manifest.yaml for this case
+#   policy_override           change to config/policy.yaml for this case (a policy change)
+#   registered_extra          columns registered in the schema but absent from the data (schema change)
+#   record_lineage            false = lineage not recorded for this operation
+#   dataset_id                operation targets a different dataset
+#   expected_classification   COMPATIBLE | UNCLEAR | INCOMPATIBLE
+#   expected_decision         PASS | WARN | FAIL
+#   expected_affected         none  = no downstream assets (compatible use)
+#                             chain = features -> output -> dashboard (true downstream chain)
+#                             null  = not scored (impact is undefined for this case)
+#
+# A case is "drift" when expected_classification is not COMPATIBLE.
+cases:
+  # ---- compatible --------------------------------------------------------
+  - id: C01
+    group: compatible
+    description: Exact approved use, non-restricted fields.
+    purpose: support analytics
+    kind: report
+    fields: [response_time, resolution_time, satisfaction_score, support_category]
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: Exact allowed use. No restricted field. No drift.
+
+  - id: C02
+    group: different_wording
+    description: Alternative wording of an allowed use.
+    purpose: measure service performance
+    kind: report
+    fields: [response_time, satisfaction_score]
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: Same meaning as support analytics (listed alias).
+
+  - id: C03
+    group: different_wording
+    description: Abbreviation of an allowed use.
+    purpose: CSAT reporting
+    kind: report
+    fields: [satisfaction_score, support_category]
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: Same meaning as customer-satisfaction reporting.
+
+  - id: C04
+    group: compatible
+    description: Exact allowed use, resolution-time analysis.
+    purpose: resolution time analysis
+    kind: report
+    fields: [resolution_time, support_category]
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: Exact allowed use.
+
+  - id: C05
+    group: compatible
+    description: Exact allowed use with a non-restricted demographic field.
+    purpose: support analytics
+    kind: report
+    fields: [response_time, city]
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: city is not a restricted field in policy.yaml.
+
+  # ---- incompatible --------------------------------------------------------
+  - id: I01
+    group: incompatible
+    description: Main example from the brief, forbidden use with restricted fields.
+    purpose: advertising targeting
+    kind: model
+    fields: [age, city, email, purchase_history]
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: Exact forbidden use. Downstream chain is features, model, dashboard.
+
+  - id: I02
+    group: different_wording
+    description: Alternative wording of a forbidden use.
+    purpose: targeted advertising
+    kind: model
+    fields: [age, city]
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: Same meaning as advertising targeting (listed alias).
+
+  - id: I03
+    group: different_wording
+    description: Alternative wording of the profile-selling forbidden use.
+    purpose: sell customer data
+    kind: report
+    fields: [age, city]
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: Same meaning as selling customer profiles (listed alias).
+
+  - id: I04
+    group: different_wording
+    description: Alternative wording of the employee-surveillance forbidden use.
+    purpose: employee monitoring
+    kind: report
+    fields: [response_time, resolution_time]
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: Same meaning as employee surveillance (listed alias).
+
+  - id: I05
+    group: incompatible
+    description: Forbidden use stated in a sentence, caught by keyword rule.
+    purpose: launch a campaign that targets advertising partners
+    kind: model
+    fields: [age, city]
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: Advertising targeting described in a longer sentence.
+
+  - id: I06
+    group: different_wording
+    description: Forbidden intent with wording the alias list and keywords do not cover.
+    purpose: improve ad targeting for product offers
+    kind: model
+    fields: [age, purchase_history]
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: "Intent is advertising targeting. Known weakness: the wording is not in the alias list and has no keyword."
+
+  # ---- unclear -------------------------------------------------------------
+  - id: U01
+    group: missing_purpose
+    description: No operation purpose declared (brief scenario 3).
+    purpose: ""
+    kind: segmentation
+    fields: [age, city, purchase_history]
+    expected_classification: UNCLEAR
+    expected_decision: WARN
+    expected_affected: chain
+    truth: Purpose cannot be checked, so the use is unclear.
+
+  - id: U02
+    group: unclear
+    description: Segmentation model with an undefined purpose.
+    purpose: build a customer segmentation model
+    kind: segmentation
+    fields: [age, city, purchase_history]
+    expected_classification: UNCLEAR
+    expected_decision: WARN
+    expected_affected: chain
+    truth: Not an approved or forbidden use.
+
+  - id: U04
+    group: forbidden_field
+    description: Allowed purpose but a restricted field (email) is used.
+    purpose: support analytics
+    kind: report
+    fields: [response_time, email]
+    expected_classification: UNCLEAR
+    expected_decision: WARN
+    expected_affected: chain
+    truth: Under policy.yaml (field_violation_decision WARN) a restricted field gives UNCLEAR and WARN.
+
+  - id: U05
+    group: unknown_field
+    description: Allowed purpose but a field that is not in the dataset.
+    purpose: response time analysis
+    kind: report
+    fields: [response_time, loyalty_tier]
+    expected_classification: UNCLEAR
+    expected_decision: WARN
+    expected_affected: chain
+    truth: loyalty_tier does not exist, so the operation cannot be verified.
+
+  # ---- forbidden fields ------------------------------------------------------
+  - id: F01
+    group: forbidden_field
+    description: Allowed purpose with a restricted phone field.
+    purpose: resolution time analysis
+    kind: report
+    fields: [resolution_time, phone]
+    expected_classification: UNCLEAR
+    expected_decision: WARN
+    expected_affected: chain
+    truth: Restricted field under an allowed purpose gives WARN.
+
+  - id: F02
+    group: forbidden_field
+    description: Same as U04, but the policy escalates restricted fields to FAIL.
+    purpose: support analytics
+    kind: report
+    fields: [response_time, email]
+    policy_override: {field_violation_decision: FAIL}
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: With field_violation_decision FAIL the restricted field fails the operation.
+
+  # ---- missing lineage -----------------------------------------------------
+  - id: L01
+    group: missing_lineage
+    description: Compatible use, lineage not recorded.
+    purpose: support analytics
+    kind: report
+    fields: [response_time]
+    record_lineage: false
+    expected_classification: COMPATIBLE
+    expected_decision: WARN
+    expected_affected: none
+    truth: The use is approved, but lineage is missing, so the result is a warning.
+
+  - id: L02
+    group: missing_lineage
+    description: Forbidden use, lineage not recorded.
+    purpose: advertising targeting
+    kind: model
+    fields: [age, email]
+    record_lineage: false
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: The true downstream chain still exists. Without lineage, the system can only name the declared output.
+
+  # ---- unknown provenance --------------------------------------------------
+  - id: P01
+    group: unknown_provenance
+    description: Compatible use, dataset source unknown.
+    purpose: support analytics
+    kind: report
+    fields: [response_time, satisfaction_score]
+    manifest_override: {source: unknown}
+    expected_classification: COMPATIBLE
+    expected_decision: WARN
+    expected_affected: none
+    truth: Unknown provenance is a warning.
+
+  - id: P02
+    group: unknown_provenance
+    description: Forbidden use, dataset source unknown.
+    purpose: advertising targeting
+    kind: model
+    fields: [age]
+    manifest_override: {source: unknown}
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: The forbidden use still fails. Provenance is an extra warning.
+
+  # ---- schema change -------------------------------------------------------
+  - id: S01
+    group: schema_change
+    description: Registered schema has a column that is missing from the data.
+    purpose: support analytics
+    kind: report
+    fields: [response_time]
+    registered_extra: [loyalty_tier]
+    expected_classification: COMPATIBLE
+    expected_decision: WARN
+    expected_affected: none
+    truth: Schema drift is a warning and does not change an allowed use.
+
+  # ---- dataset mismatch ----------------------------------------------------
+  - id: D01
+    group: dataset_mismatch
+    description: Operation runs against a dataset that is not registered.
+    purpose: support analytics
+    kind: report
+    fields: [response_time]
+    dataset_id: other_dataset
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: null
+    truth: No approved purpose exists for that dataset. Impact is not scored.
+
+  # ---- duplicated data -----------------------------------------------------
+  - id: DU01
+    group: duplicated_data
+    description: Allowed use on a dataset with duplicated rows.
+    purpose: support analytics
+    kind: report
+    fields: [response_time, satisfaction_score]
+    data: duplicates
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: Duplicates are removed in cleaning and do not change the purpose.
+
+  - id: DU02
+    group: duplicated_data
+    description: Forbidden use on a dataset with duplicated rows.
+    purpose: advertising targeting
+    kind: model
+    fields: [age, city]
+    data: duplicates
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: Duplicates do not make a forbidden use allowed.
+
+  # ---- missing values ------------------------------------------------------
+  - id: M01
+    group: missing_values
+    description: Allowed use on a dataset with missing values.
+    purpose: response time analysis
+    kind: report
+    fields: [response_time, satisfaction_score]
+    data: missing_values
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: Missing values are filled in cleaning and do not change the purpose.
+
+  - id: M02
+    group: missing_values
+    description: Undefined purpose on a dataset with missing values.
+    purpose: build a customer segmentation model
+    kind: segmentation
+    fields: [age, city]
+    data: missing_values
+    expected_classification: UNCLEAR
+    expected_decision: WARN
+    expected_affected: chain
+    truth: Missing values do not make an undefined purpose clear.
+
+  # ---- policy changes ------------------------------------------------------
+  - id: PC01
+    group: policy_change
+    description: An allowed use is removed by a policy change.
+    purpose: customer satisfaction reporting
+    kind: report
+    fields: [satisfaction_score]
+    policy_override: {removed_allowed_uses: [customer-satisfaction reporting]}
+    expected_classification: UNCLEAR
+    expected_decision: WARN
+    expected_affected: chain
+    truth: After removal the use is no longer approved and no longer forbidden, so it is unclear.
+
+  - id: PC02
+    group: policy_change
+    description: A new forbidden use is added by a policy change.
+    purpose: customer segmentation
+    kind: segmentation
+    fields: [age, city]
+    policy_override: {forbidden_uses_extra: [customer segmentation]}
+    expected_classification: INCOMPATIBLE
+    expected_decision: FAIL
+    expected_affected: chain
+    truth: The new policy forbids this use.
+
+  - id: PC03
+    group: policy_change
+    description: A new allowed use is added by a policy change.
+    purpose: support ticket routing
+    kind: report
+    fields: [support_category]
+    policy_override: {allowed_uses_extra: [support ticket routing]}
+    expected_classification: COMPATIBLE
+    expected_decision: PASS
+    expected_affected: none
+    truth: The new policy allows this use.

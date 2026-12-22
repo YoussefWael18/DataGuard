@@ -1,0 +1,28 @@
+# DataGuard AI policy for the penguins bundle. Research prototype only; not a compliance policy.
+policy_version: "1.0"
+allowed_uses_extra: []
+forbidden_uses_extra: []
+removed_allowed_uses: []
+aliases:
+  allowed:
+    ecological research:
+      - ecology research
+      - research on penguin ecology
+    body-size analysis:
+      - body mass analysis
+      - analyse body size
+      - mass by species reporting
+    morphometric reporting:
+      - morphometric report
+      - measurement reporting
+  forbidden:
+    advertising targeting:
+      - ad targeting
+      - targeted advertising
+      - marketing targeting
+forbidden_keywords:
+  - advertis
+  - sell
+  - sale of
+restricted_fields: []
+field_violation_decision: WARN
