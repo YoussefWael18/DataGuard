@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# virtual environments (never ship these)
+.venv/
+venv/
+env/
+
+# generated outputs and run folders (create them with the commands in the README)
+outputs/
+
+# model caches and downloads (the advisory model is installed by pip, not stored here)
+*.safetensors
+.cache/
+
+# local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
