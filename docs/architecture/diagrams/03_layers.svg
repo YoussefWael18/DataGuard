@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" width="1200" height="1000" role="img" aria-label="Packages in five layers; imports only go down"><rect width="1200" height="1000" fill="#0c0c0c"/>
+<rect x="40" y="40" width="1120" height="158" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="40" y="40" width="170" height="158" fill="#f4f3ef"/>
+<text x="125" y="128" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="23" font-weight="900" fill="#0c0c0c" text-anchor="middle" data-mx="162">ENTER</text>
+<rect x="222.0" y="54" width="451.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="236.0" y="92" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="433.0">gui</text>
+<text x="236.0" y="124" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="435.0">Server and page</text>
+<text x="236.0" y="162" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">274 lines</text>
+<rect x="693.0" y="54" width="451.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="707.0" y="92" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="433.0">cli</text>
+<text x="707.0" y="124" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="435.0">Commands</text>
+<text x="707.0" y="162" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">235 lines</text>
+<path d="M620 226L605.1 201.2L634.9 201.2Z" fill="#ff4d1c"/>
+<path d="M620.0 198.0L620.0 206.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<rect x="40" y="226" width="1120" height="158" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="40" y="226" width="170" height="158" fill="#f4f3ef"/>
+<text x="125" y="314" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="23" font-weight="900" fill="#0c0c0c" text-anchor="middle" data-mx="162">ORGANISE</text>
+<rect x="222.0" y="240" width="294.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="236.0" y="278" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="276.0">workspace</text>
+<text x="236.0" y="310" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="278.0">Runs, bundles, lab</text>
+<text x="236.0" y="348" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">306 lines</text>
+<rect x="536.0" y="240" width="294.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="550.0" y="278" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="276.0">evaluation</text>
+<text x="550.0" y="310" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="278.0">Measure</text>
+<text x="550.0" y="348" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">1,609 lines</text>
+<rect x="850.0" y="240" width="294.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="864.0" y="278" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="276.0">pipeline</text>
+<text x="864.0" y="310" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="278.0">Order of stages</text>
+<text x="864.0" y="348" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">603 lines</text>
+<path d="M620 412L605.1 387.2L634.9 387.2Z" fill="#ff4d1c"/>
+<path d="M620.0 384.0L620.0 392.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<rect x="40" y="412" width="1120" height="158" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="40" y="412" width="170" height="158" fill="#ff4d1c"/>
+<text x="125" y="500" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="23" font-weight="900" fill="#0c0c0c" text-anchor="middle" data-mx="162">JUDGE</text>
+<rect x="222.0" y="426" width="168.4" height="130" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
+<text x="236.0" y="464" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="150.4">propagation</text>
+<text x="236.0" y="496" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="152.4">Limits and rules</text>
+<text x="236.0" y="534" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">513 lines</text>
+<rect x="410.4" y="426" width="168.4" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4" stroke-dasharray="4 8"/>
+<text x="424.4" y="464" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="150.4">ai</text>
+<text x="424.4" y="496" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="152.4">Second reader</text>
+<text x="424.4" y="534" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">633 lines</text>
+<rect x="598.8" y="426" width="168.4" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="612.8" y="464" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="150.4">enforcement</text>
+<text x="612.8" y="496" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="152.4">Gate</text>
+<text x="612.8" y="534" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">28 lines</text>
+<rect x="787.2" y="426" width="168.4" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="801.2" y="464" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="150.4">evidence</text>
+<text x="801.2" y="496" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="152.4">Seal, replay</text>
+<text x="801.2" y="534" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">260 lines</text>
+<rect x="975.6" y="426" width="168.4" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="989.6" y="464" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="150.4">detection</text>
+<text x="989.6" y="496" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="152.4">Baselines</text>
+<text x="989.6" y="534" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">254 lines</text>
+<path d="M620 598L605.1 573.2L634.9 573.2Z" fill="#ff4d1c"/>
+<path d="M620.0 570.0L620.0 578.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<rect x="40" y="598" width="1120" height="158" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="40" y="598" width="170" height="158" fill="#f4f3ef"/>
+<text x="125" y="686" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="23" font-weight="900" fill="#0c0c0c" text-anchor="middle" data-mx="162">OBSERVE</text>
+<rect x="222.0" y="612" width="294.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="236.0" y="650" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="276.0">operations</text>
+<text x="236.0" y="682" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="278.0">Run, track columns</text>
+<text x="236.0" y="720" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">247 lines</text>
+<rect x="536.0" y="612" width="294.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="550.0" y="650" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="276.0">lineage</text>
+<text x="550.0" y="682" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="278.0">Events, graph</text>
+<text x="550.0" y="720" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">480 lines</text>
+<rect x="850.0" y="612" width="294.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="864.0" y="650" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="276.0">ingestion</text>
+<text x="864.0" y="682" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="278.0">Read files</text>
+<text x="864.0" y="720" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">239 lines</text>
+<path d="M620 784L605.1 759.2L634.9 759.2Z" fill="#ff4d1c"/>
+<path d="M620.0 756.0L620.0 764.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<rect x="40" y="784" width="1120" height="158" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="40" y="784" width="170" height="158" fill="#f4f3ef"/>
+<text x="125" y="872" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="23" font-weight="900" fill="#0c0c0c" text-anchor="middle" data-mx="162">SHARE</text>
+<rect x="222.0" y="798" width="451.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="236.0" y="836" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="433.0">policy</text>
+<text x="236.0" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="435.0">Manifest, wordings</text>
+<text x="236.0" y="906" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">191 lines</text>
+<rect x="693.0" y="798" width="451.0" height="130" fill="#0c0c0c" stroke="#f4f3ef" stroke-width="4"/>
+<text x="707.0" y="836" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="433.0">core</text>
+<text x="707.0" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="435.0">Hashes, settings</text>
+<text x="707.0" y="906" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">92 lines</text>
+<text x="40" y="992" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="1120">Sizes are lines of Python. An import may only point down or sideways, never up.</text>
+</svg>

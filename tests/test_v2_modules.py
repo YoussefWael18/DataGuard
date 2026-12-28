@@ -5,16 +5,16 @@ import json
 import pandas as pd
 import pytest
 
-from src.evidence import build_propagated_evidence, replay_evidence, validate_replay
-from src.gate import gate_outcome
-from src.input_loader import InputFormatError, load_table
-from src.lineage import LineageGraph
-from src.operation import KNOWN_KINDS, OperationSpec, OperationSpecError
-from src.pipeline import base_steps, build_lineage, operation_steps, run_pipeline
-from src.purpose_taint import (TaintStore, build_taints, combine, detect_propagated, diff_policies,
+from dataguard.evidence.records import build_propagated_evidence, replay_evidence, validate_replay
+from dataguard.enforcement.gate import gate_outcome
+from dataguard.ingestion.input_loader import InputFormatError, load_table
+from dataguard.lineage.graph import LineageGraph
+from dataguard.operations import KNOWN_KINDS, OperationSpec, OperationSpecError
+from dataguard.pipeline import base_steps, build_lineage, operation_steps, run_pipeline
+from dataguard.propagation import (TaintStore, build_taints, combine, detect_propagated, diff_policies,
                                effective_policy, policy_path, purpose_id, replay_policy_change,
                                restrictive_ancestor, root_record)
-from src.runtime_lineage import (RuntimeLineageRecorder, correlate, load_observations, observation_core_hash,
+from dataguard.lineage import (RuntimeLineageRecorder, correlate, load_observations, observation_core_hash,
                                  observation_status)
 
 
@@ -352,8 +352,8 @@ def test_observation_change_detected():
 
 
 def test_legacy_evidence_still_replays(scenario_ops, manifest, policy, raw_csv, tmp_path):
-    from src.evidence import build_evidence, replay_evidence as rep
-    from src.purpose_detector import check_operation, prepare_policy
+    from dataguard.evidence.records import build_evidence, replay_evidence as rep
+    from dataguard.detection.direct import check_operation, prepare_policy
     steps = base_steps(manifest["dataset_id"])
     ops = list(scenario_ops.values())
     for op in ops:
@@ -415,7 +415,7 @@ def test_unknown_kind_in_pipeline_takes_generic_path(manifest, policy, scenario_
 
 
 def test_run_operation_work_still_rejects_unknown_kind():
-    from src.pipeline import run_operation_work
+    from dataguard.operations import run_operation_work
     with pytest.raises(ValueError):
         run_operation_work(pd.DataFrame({"a": [1]}), {"kind": "weird", "fields_used": ["a"]})
 

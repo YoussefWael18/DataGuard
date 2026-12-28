@@ -1,118 +1,95 @@
-# DataGuard AI: purpose-propagation research prototype
+# DataGuard AI
 
-DataGuard AI checks whether a derived dataset or model is used for a purpose that its source data allows.
+DataGuard checks whether a report, model or segment is used for a purpose that its **source data** allows, however many
+steps away the source is. It follows each restriction through the lineage graph, refuses to approve what it did not observe, keeps
+evidence that can be replayed, and uses small local AI models as a second reader that can only make a decision stricter.
+
 It is a research prototype. It is not a compliance tool, not a security control, and not a replacement for human review.
 
-## What it does
+## Start
 
-- Reads a CSV, Parquet or flat JSON table, plus a **dataset bundle**: a manifest (approved and forbidden uses,
-  sensitive fields), a policy (aliases, restricted fields, keyword rules) and a set of operations.
-- Runs each operation (a report, a simulated model, or a segmentation) and records start, complete and fail
-  events at the instrumented steps only.
-- Propagates each dataset's policy through lineage to derived assets. An operation is checked against the most
-  restrictive policy among its inputs.
-- Writes a run folder with decisions, reasons, lineage, evidence files and a replay check.
-- Optionally adds **advisory** purpose and field suggestions from a local pretrained embedding model.
-  The suggestions never change a decision.
-
-## What it does not do
-
-- It does not enforce access. The `gate` option is a **simulated output filter**: it decides after an operation
-  has computed its result, and only stops the write of that operation's output file within this process.
-- It does not prove who wrote a run or evidence file. Hashes are unkeyed SHA-256 values. They detect that stored
-  content no longer matches its recorded hash, and that an input differs from the recorded one.
-- It does not give legal, regulatory or audit-grade assurance.
-- It does not send rows or values to any service. The code has no network calls; a test checks this.
-- It does not support arbitrary datasets. Two bundles are provided. A new dataset needs its own bundle and review.
-- It does not parse SQL. SQL ambiguity is not handled.
-
-## Setup
-
-Python 3.13 was used for every result reported here. Other versions are not tested.
+Python 3.13 was used for everything reported here.
 
 ```
 python -m venv .venv
-. .venv/bin/activate              # Windows PowerShell: .venv\Scripts\Activate.ps1
+. .venv/bin/activate                 # Windows PowerShell: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-pip install -r requirements-ai.txt   # optional: local advisory model (see docs/AI_FEATURE.md)
+pip install -r requirements-ai.txt   # optional: the AI layer
+cp .env.example .env                 # optional: settings, no secrets
+python app.py models pull            # once, about 400 MB; the only command that uses the network
+python app.py gui                    # http://127.0.0.1:8600
 ```
 
-## How to run the demo
+The interface has three screens: **Check** (pick the data, press one button), **Result** (one answer and one reason for each use) and
+**How it was decided** (five steps, played on the graph). Everything else is under **Technical**. Start with **support ai demo**: it shows all
+three answers and what the AI adds.
+
+## Command line
 
 ```
-python app.py generate            # writes data/raw/customer_support_data.csv (deterministic, seed 42); already included
-python app.py run                 # customer_support bundle -> outputs/runs/<run_id>/
-python app.py run --bundle penguins --run-id penguins-1
-python app.py run --bundle penguins --run-id penguins-2 --advisor     # adds local-model suggestions if installed
-python app.py journal-eval        # held-out protocol report -> outputs/journal_evaluation/
-streamlit run dashboard/streamlit_app.py
+python app.py run                                            # customer_support bundle -> outputs/runs/<run_id>/
+python app.py run --bundle support_ai_demo --ai guarded      # with the AI review
+python app.py run --bundle penguins --gate gate              # withhold the output of a FAIL
+python app.py journal-eval                                   # rule evaluation (360 final cases)
+python app.py ai-eval                                        # AI evaluation
+python app.py models status                                  # are the pinned models present and unchanged?
+python -m pytest -q                                          # 259 tests
 ```
 
-By default a run keeps **no row values**: the run folder holds schema, hashes, aggregate outputs, lineage,
-observations and evidence. Add `--keep-rows` (or tick "Keep rows" in the dashboard) to also store the input copy and the
-cleaned table. Run IDs must be new; an existing run folder is never overwritten.
+## How it works
 
-To delete a run: `rm -rf outputs/runs/<run_id>` or use "Delete" in the dashboard's "Runs saved on disk" panel.
-To clear an uploaded input from the dashboard session, use "Clear input from memory".
+1. A **bundle** describes a dataset: approved and forbidden uses, restricted columns, and the operations to run.
+2. Each operation runs behind instrumented boundaries, and the columns it reads are recorded.
+3. A lineage DAG is built. Every edge is marked **observed** or only **declared**.
+4. Restrictions flow downstream: allowed uses are intersected, forbidden uses and restricted columns are added up.
+5. Rules return **PASS**, **WARN** or **FAIL**. Without fully observed lineage there is no PASS.
+6. The AI reads the purpose wording and the operation's metadata. It can turn a PASS into WARN, and nothing else.
+7. Each decision is stored with hashes, can be replayed, and can be judged again under a changed policy.
 
-Uploads are limited to 50 MB, checked before the file is fully read.
-
-## How to run the tests
-
-```
-python -m pytest -q
-```
-
-At the time of this release the suite has 191 tests. The result is recorded in `docs/REPRODUCIBILITY.md`.
-Tests that need the optional advisory model are skipped when `wordllama` is not installed.
-
-## Dataset bundles
-
-| bundle | data | licence | notes |
-|---|---|---|---|
-| `config/bundles/customer_support` | `data/raw/customer_support_data.csv`, 1,000 synthetic support records, generated by `src/data_generator.py` (seed 42) | generated by this project; no third-party data | identifiers and restricted fields present; 3 operation types |
-| `config/bundles/penguins` | `data/penguins/penguins.csv`, 344 rows, 19 missing values | CC0 (see `data/penguins/PROVENANCE.md`) | categorical fields, no identifiers; 4 operations, one deliberately forbidden |
-
-Both bundles are demonstrations. The penguins bundle's policy is illustrative: its "approved" uses are example
-research purposes written for this prototype, not a real data-use agreement.
-
-## Project layout
+## Layout
 
 ```
-app.py                    command line (generate, pipeline, evaluate, demo, journal-eval, run)
-src/                      the engine (see docs/ARCHITECTURE.md)
-config/bundles/           one folder per dataset: manifest.yaml, policy.yaml, operations.yaml
-dashboard/                Streamlit run workspace
-data/                     synthetic and CC0 sample data
-results/                  journal evaluation output shipped with this release
-docs/                     architecture, evaluation, reproducibility, AI feature, history
-tests/                    pytest suite
+app.py               command line entry
+dataguard/           the engine, one package per responsibility (docs/ARCHITECTURE.md)
+config/bundles/      customer_support, penguins, support_ai_demo
+data/                synthetic and openly licensed sample data, AI benchmark
+results/             evaluation output shipped with this version
+docs/                documentation
+tests/               pytest suite
+dashboard/           the previous Streamlit interface
 ```
 
 ## Documentation
 
-- `docs/ARCHITECTURE.md`: components, data flow, what is observed and what is declared.
-- `docs/EVALUATION.md`: protocol, results, intervals, comparators, resource use, history, limitations.
-- `docs/REPRODUCIBILITY.md`: exact commands, environment, checksums, and the verification run.
-- `docs/AI_FEATURE.md`: the advisory model, its licence questions, and its measured behaviour.
-- `CHANGELOG.md`: what changed from the v2 prototype.
+| Document | Content |
+|---|---|
+| [docs/RESEARCH.md](docs/RESEARCH.md) | Methodology, related work, research gap, contribution, results, limits |
+| [docs/architecture/DataGuard_Architecture.docx](docs/architecture/DataGuard_Architecture.docx) | Architecture in Word, with 13 diagrams and a five-minute explanation |
+| [docs/presentation/DataGuard_slides.pdf](docs/presentation/DataGuard_slides.pdf) | The slides, 12 pages, one idea and one picture each |
+| [docs/presentation/DataGuard_slides_detailed.pdf](docs/presentation/DataGuard_slides_detailed.pdf) | The longer version, 23 pages, for questions. Its screenshots show the interface before it was simplified |
+| [docs/AI_LAYER.md](docs/AI_LAYER.md) | What the AI does, what it may not do, models, measurements |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Packages, stages, lineage, evidence, web interface |
+| [docs/EVALUATION.md](docs/EVALUATION.md) | Protocol and full results of the rule evaluation |
+| [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) | Commands, versions, checksums |
+| [docs/AI_FEATURE.md](docs/AI_FEATURE.md) | The original WordLlama advisor |
+| [docs/research/related_work_notes.md](docs/research/related_work_notes.md) | Sources and quotes behind the related work |
 
-## Known limitations (summary)
+## Limits to know first
 
-- All held-out cases are synthetic and were written by the same author as the rules. Perfect agreement on the frozen
-  final split is a regression result, not evidence that the method generalises.
-- The final split was inspected during development, so it is not an independent test.
-- The proposed method is conservative and sends most held-out cases to review (review burden 0.84 on the final split).
-- The advisory model is a pretrained static embedding model. It misses some obvious matches (for example "mail" vs "email")
-  and abstains on many paraphrases. Its licence question is unresolved (see `docs/AI_FEATURE.md`).
-- Two dataset bundles are not a general dataset-support claim. Nothing has been tested with other schemas.
-- Latency and memory numbers come from one machine and one run. Process memory and CPU time were not measured.
-- No licence file has been chosen for this project. Add one before any public release.
+- Every evaluation case is synthetic. The rule cases share an author with the rules; the AI phrases were written by an LLM assistant.
+  The scores are not evidence of real-world accuracy.
+- Refusing to approve unobserved lineage is costly: 84% of the final cases go to a person.
+- The AI reads names. When names say nothing it cannot help, and when they lie it can be fooled.
+- The gate decides after the operation has run and only stops one file from being written. It is not access control.
+- Hashes are not signed. They show that content changed, not who wrote it.
+- Rows are not stored unless you ask (`--keep-rows`). Nothing is sent to an online service.
+- SQL is not parsed. A new dataset needs its own bundle and review.
 
 ## Licences and attribution
 
-- Penguins data: Gorman, K.B., Williams, T.D., Fraser, W.R. (2014); Palmer Station LTER; distributed in the
-  `palmerpenguins` package by Horst, Hill and Gorman under CC0. Details in `data/penguins/PROVENANCE.md`.
-- Advisory model (optional): WordLlama 0.4.0.post1, MIT wheel, by its authors. Its weights are shipped inside the wheel
-  and are described by the authors as derived from Llama-family embeddings. Licence status unresolved; see `docs/AI_FEATURE.md`.
-- Project code: no licence has been chosen yet.
+- Penguins data: Gorman, Williams and Fraser (2014), Palmer Station LTER, from `palmerpenguins`, CC0. See `data/penguins/PROVENANCE.md`.
+- Data Privacy Vocabulary purposes: W3C Community Group, W3C Software and Document License. See `data/external/dpv/PROVENANCE.md`.
+- `all-MiniLM-L6-v2` and `nli-MiniLM2-L6-H768`: Apache-2.0, downloaded and not included here.
+- Archivo font: SIL Open Font License, `dataguard/gui/static/archivo-LICENSE.txt`.
+- WordLlama (optional): MIT code; the licence status of its weights is unresolved, see `docs/AI_FEATURE.md`.
+- Project code: **no licence has been chosen yet.** Add one before any public release.

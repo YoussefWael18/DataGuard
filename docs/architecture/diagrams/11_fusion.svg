@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="Fusion grid: twelve situations, and the AI changes the answer in one of them"><rect width="1200" height="700" fill="#0c0c0c"/>
+<text x="40" y="150" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#f4f3ef" text-anchor="start">Rules said</text>
+<text x="505" y="60" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#f4f3ef" text-anchor="middle">AI in advisory mode</text>
+<text x="945" y="60" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#f4f3ef" text-anchor="middle">AI in guarded mode</text>
+<text x="395" y="104" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="600" fill="#aeada8" text-anchor="middle">no concern</text>
+<text x="615" y="104" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="600" fill="#aeada8" text-anchor="middle">concern</text>
+<text x="835" y="104" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="600" fill="#aeada8" text-anchor="middle">no concern</text>
+<text x="1055" y="104" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="600" fill="#aeada8" text-anchor="middle">concern</text>
+<rect x="60" y="178" width="150" height="54" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
+<text x="135.0" y="213.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">PASS</text>
+<rect x="290" y="130" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<rect x="328" y="173" width="130" height="50" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
+<text x="393.0" y="206.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">PASS</text>
+<rect x="510" y="130" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<rect x="548" y="173" width="130" height="50" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
+<text x="613.0" y="206.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">PASS</text>
+<rect x="730" y="130" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<rect x="768" y="173" width="130" height="50" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
+<text x="833.0" y="206.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">PASS</text>
+<rect x="950" y="130" width="206" height="136" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
+<text x="1053" y="166" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="middle">changed to</text>
+<defs><pattern id="ht988182" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
+<rect x="988" y="182" width="130" height="50" fill="url(#ht988182)" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="1003" y="186" width="100" height="42" fill="#0c0c0c"/>
+<text x="1053.0" y="215.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
+<defs><pattern id="ht60328" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
+<rect x="60" y="328" width="150" height="54" fill="url(#ht60328)" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="75" y="332" width="120" height="46" fill="#0c0c0c"/>
+<text x="135.0" y="363.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
+<rect x="290" y="280" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<defs><pattern id="ht328323" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
+<rect x="328" y="323" width="130" height="50" fill="url(#ht328323)" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="343" y="327" width="100" height="42" fill="#0c0c0c"/>
+<text x="393.0" y="356.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
+<rect x="510" y="280" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<defs><pattern id="ht548323" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
+<rect x="548" y="323" width="130" height="50" fill="url(#ht548323)" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="563" y="327" width="100" height="42" fill="#0c0c0c"/>
+<text x="613.0" y="356.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
+<rect x="730" y="280" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<defs><pattern id="ht768323" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
+<rect x="768" y="323" width="130" height="50" fill="url(#ht768323)" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="783" y="327" width="100" height="42" fill="#0c0c0c"/>
+<text x="833.0" y="356.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
+<rect x="950" y="280" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<defs><pattern id="ht988323" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
+<rect x="988" y="323" width="130" height="50" fill="url(#ht988323)" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="1003" y="327" width="100" height="42" fill="#0c0c0c"/>
+<text x="1053.0" y="356.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
+<rect x="60" y="478" width="150" height="54" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
+<text x="135.0" y="513.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">FAIL</text>
+<rect x="290" y="430" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<rect x="328" y="473" width="130" height="50" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
+<text x="393.0" y="506.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">FAIL</text>
+<rect x="510" y="430" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<rect x="548" y="473" width="130" height="50" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
+<text x="613.0" y="506.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">FAIL</text>
+<rect x="730" y="430" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<rect x="768" y="473" width="130" height="50" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
+<text x="833.0" y="506.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">FAIL</text>
+<rect x="950" y="430" width="206" height="136" fill="#1b1b1b" stroke="#5b5a56" stroke-width="4"/>
+<rect x="988" y="473" width="130" height="50" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
+<text x="1053.0" y="506.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">FAIL</text>
+<text x="40" y="636" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="32" font-weight="900" fill="#f4f3ef" text-anchor="start">Twelve situations. The AI changes the answer in one.</text>
+<text x="40" y="672" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start">It can cost a person a look. It cannot approve anything, and it cannot block anything.</text>
+</svg>

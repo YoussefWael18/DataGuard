@@ -11,9 +11,9 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-from src import run_workspace as rw
-from src.manifest import load_bundle, validate_manifest
-from src.pipeline import run_pipeline
+from dataguard.workspace import runs as rw
+from dataguard.policy.manifest import load_bundle, validate_manifest
+from dataguard.pipeline import run_pipeline
 
 ROOT = Path(__file__).resolve().parents[1]
 PENGUIN_CSV = ROOT / "data" / "penguins" / "penguins.csv"
@@ -46,7 +46,7 @@ def test_both_bundles_validate_against_their_own_data(penguins, support):
 
 
 def test_penguins_pipeline_decisions_and_missing_values(penguins, tmp_path):
-    from src.runtime_lineage import RuntimeLineageRecorder
+    from dataguard.lineage import RuntimeLineageRecorder
     df = pd.read_csv(PENGUIN_CSV)
     rec = RuntimeLineageRecorder(tmp_path / "pg", run_id="pg-1")
     run = run_pipeline(None, penguins["manifest"], penguins["policy"], penguins["operations"], tmp_path / "pg",
@@ -121,6 +121,6 @@ def test_unknown_kind_in_bundle_is_review_not_pass(penguins, tmp_path):
 def test_load_bundle_reports_missing_files(tmp_path):
     (tmp_path / "bad").mkdir()
     (tmp_path / "bad" / "manifest.yaml").write_text("dataset_id: x\n")
-    from src.manifest import ManifestError
+    from dataguard.policy.manifest import ManifestError
     with pytest.raises(ManifestError, match="missing"):
         load_bundle(tmp_path / "bad")

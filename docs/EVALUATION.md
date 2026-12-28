@@ -1,4 +1,6 @@
-# Evaluation
+# Evaluation of the rules
+
+The AI layer is evaluated separately: [AI_LAYER.md](AI_LAYER.md) and `results/ai_evaluation/report.md`.
 
 Status: a regression check on a frozen synthetic set written by the author of the rules. It is not an independent
 test, not a real-world accuracy estimate, and not a basis for journal submission.

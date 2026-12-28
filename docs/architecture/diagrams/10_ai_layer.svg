@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1130" width="1200" height="1130" role="img" aria-label="The AI layer in three lanes, all ending in one bounded fusion step"><rect width="1200" height="1130" fill="#dcdbd6"/>
+<text x="40" y="56" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="start">It is given</text>
+<text x="336" y="56" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="start">Model</text>
+<text x="596" y="56" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="start">It asks</text>
+<text x="896" y="56" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="start">It can answer</text>
+<rect x="20" y="80" width="1160" height="228" fill="#c9c8c2"/>
+<rect x="40" y="122" width="250" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="60" y="160" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="218">Purpose text</text>
+<text x="60" y="188" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">and every wording</text>
+<text x="60" y="216" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">in the policy</text>
+<rect x="336" y="100" width="214" height="86" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="354" y="136" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#f4f3ef" text-anchor="start">MiniLM</text>
+<text x="354" y="166" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="500" fill="#aeada8" text-anchor="start">similarity</text>
+<rect x="336" y="198" width="214" height="86" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="354" y="234" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#f4f3ef" text-anchor="start">NLI</text>
+<text x="354" y="264" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="500" fill="#aeada8" text-anchor="start">entailment</text>
+<path d="M336 192L319.0 181.8L319.0 202.2Z" fill="#0c0c0c"/>
+<path d="M290.0 192.0L322.4 192.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<path d="M596 192L579.0 181.8L579.0 202.2Z" fill="#0c0c0c"/>
+<path d="M550.0 192.0L582.4 192.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="596" y="122" width="250" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="616" y="160" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="218">What does</text>
+<text x="616" y="188" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">this purpose mean?</text>
+<path d="M896 192L879.0 181.8L879.0 202.2Z" fill="#0c0c0c"/>
+<path d="M846.0 192.0L882.4 192.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="896" y="92" width="264" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="910" y="119" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="244">Reads as forbidden</text>
+<text x="910" y="142" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start">AI1</text>
+<rect x="896" y="160" width="264" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="910" y="187" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="244">Probably this use</text>
+<text x="910" y="210" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start">S1</text>
+<rect x="896" y="228" width="264" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="910" y="255" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="244">I do not know</text>
+<text x="910" y="278" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start">abstain</text>
+<rect x="20" y="328" width="1160" height="228" fill="#c9c8c2"/>
+<rect x="40" y="370" width="250" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="60" y="408" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="218">Names</text>
+<text x="60" y="436" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">of the output, its</text>
+<text x="60" y="464" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">columns, its consumers</text>
+<rect x="336" y="394" width="214" height="86" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="354" y="430" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#f4f3ef" text-anchor="start">MiniLM</text>
+<text x="354" y="460" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="500" fill="#aeada8" text-anchor="start">similarity</text>
+<path d="M336 440L319.0 429.8L319.0 450.2Z" fill="#0c0c0c"/>
+<path d="M290.0 440.0L322.4 440.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<path d="M596 440L579.0 429.8L579.0 450.2Z" fill="#0c0c0c"/>
+<path d="M550.0 440.0L582.4 440.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="596" y="370" width="250" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="616" y="408" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="218">Does the work</text>
+<text x="616" y="436" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">fit the words?</text>
+<path d="M896 440L879.0 429.8L879.0 450.2Z" fill="#0c0c0c"/>
+<path d="M846.0 440.0L882.4 440.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="896" y="340" width="264" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="910" y="367" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="244">Looks forbidden</text>
+<text x="910" y="390" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start">AI2</text>
+<rect x="896" y="408" width="264" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="910" y="435" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="244">Cannot be read</text>
+<text x="910" y="458" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start">AI4</text>
+<rect x="896" y="476" width="264" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="910" y="503" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="244">Fits</text>
+<text x="910" y="526" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start">nothing to add</text>
+<rect x="20" y="576" width="1160" height="228" fill="#c9c8c2"/>
+<rect x="40" y="618" width="250" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="60" y="656" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="218">Column names</text>
+<text x="60" y="684" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">of the dataset</text>
+<rect x="336" y="642" width="214" height="86" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="354" y="678" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#f4f3ef" text-anchor="start">MiniLM</text>
+<text x="354" y="708" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="500" fill="#aeada8" text-anchor="start">similarity</text>
+<path d="M336 688L319.0 677.8L319.0 698.2Z" fill="#0c0c0c"/>
+<path d="M290.0 688.0L322.4 688.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<path d="M596 688L579.0 677.8L579.0 698.2Z" fill="#0c0c0c"/>
+<path d="M550.0 688.0L582.4 688.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="596" y="618" width="250" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="616" y="656" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="218">Is a personal</text>
+<text x="616" y="684" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">column undeclared?</text>
+<path d="M896 688L879.0 677.8L879.0 698.2Z" fill="#0c0c0c"/>
+<path d="M846.0 688.0L882.4 688.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="896" y="656" width="264" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="910" y="683" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="244">Tell the owner</text>
+<text x="910" y="706" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="500" fill="#0c0c0c" text-anchor="start">AI3</text>
+<text x="40" y="866" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="700" fill="#0c0c0c" text-anchor="start" data-mx="1120">Orange answers are concerns. Only they can reach the decision, and only in guarded mode.</text>
+<path d="M600 926L582.0 896.0L618.0 896.0Z" fill="#ff4d1c"/>
+<path d="M600.0 884.0L600.0 902.0" fill="none" stroke="#ff4d1c" stroke-width="10" stroke-linejoin="miter"/>
+<rect x="40" y="930" width="1120" height="96" fill="#0c0c0c"/>
+<text x="600" y="990" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="30" font-weight="800" fill="#f4f3ef" text-anchor="middle" data-mx="1090">final = the stricter of ( rules , WARN if there is a concern )</text>
+<text x="40" y="1072" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="1120">Both models are pretrained and run on the CPU. Only thresholds were fitted in this project.</text>
+<text x="40" y="1100" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="1120">If a model is missing or changed, the review is “unavailable” and the rules stand.</text>
+</svg>

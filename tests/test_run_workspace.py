@@ -4,9 +4,9 @@ from pathlib import Path
 
 import pytest
 
-from src import run_workspace as rw
-from src.input_loader import InputFormatError
-from src.manifest import load_yaml
+from dataguard.workspace import runs as rw
+from dataguard.ingestion.input_loader import InputFormatError
+from dataguard.policy.manifest import load_yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -162,7 +162,7 @@ def test_delete_run_removes_only_that_run(demo_bytes, manifest, policy, ops, tmp
 
 
 def test_size_limit_is_checked_before_full_read(tmp_path):
-    from src.input_loader import load_table, InputFormatError
+    from dataguard.ingestion.input_loader import load_table, InputFormatError
     big = tmp_path / "big.csv"
     big.write_bytes(b"a,b\n" + b"1,2\n" * 1000)
     with pytest.raises(InputFormatError, match="limit"):
@@ -181,6 +181,6 @@ def test_size_limit_is_checked_before_full_read(tmp_path):
 def test_no_network_calls_in_source():
     import re as _re
     bad = _re.compile(r"\b(urllib\.request|requests\.|http\.client|socket\.|urlopen|httpx|aiohttp)")
-    hits = [str(p) for p in (Path(__file__).resolve().parents[1] / "src").rglob("*.py")
+    hits = [str(p) for p in (Path(__file__).resolve().parents[1] / "dataguard").rglob("*.py")
             if bad.search(p.read_text(encoding="utf-8"))]
     assert hits == []

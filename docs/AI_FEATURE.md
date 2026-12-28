@@ -1,8 +1,11 @@
-# Advisory feature: local embedding model
+# Original advisory feature: WordLlama
+
+This is the advisor of the previous version, kept for comparison (`--advisor`). The current AI layer is described in
+[AI_LAYER.md](AI_LAYER.md), including a measured comparison with this model.
 
 ## What it does
 
-`src/advisor.py` adds two kinds of advice to a run. Both are advisory only.
+`dataguard/ai/advisor.py` adds two kinds of advice to a run. Both are advisory only.
 
 1. **Purpose mapping.** Maps an operation's free-text purpose to the closest policy use, allowed or forbidden, including
    the policy's alias phrases. It returns a suggestion, the similarity, the runner-up, and a status.

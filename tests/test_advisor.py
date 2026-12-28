@@ -12,9 +12,10 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src.advisor import Advisor, AdvisorUnavailable, advise_operation
-from src.manifest import load_bundle
-from src.pipeline import run_pipeline
+from dataguard.ai.advisor import Advisor, advise_operation
+from dataguard.ai.errors import AdvisorUnavailable
+from dataguard.policy.manifest import load_bundle
+from dataguard.pipeline import run_pipeline
 
 ROOT = __import__("pathlib").Path(__file__).resolve().parents[1]
 
@@ -133,7 +134,7 @@ def test_advise_operation_packages_both_suggestions(manifest, policy):
 # ---- real model (skipped if the pip package is not installed) -------------------------------
 def test_real_model_loads_and_suggests_offline(tmp_path, monkeypatch):
     pytest.importorskip("wordllama")
-    from src.advisor import default_advisor
+    from dataguard.ai.wordllama_backend import default_advisor
 
     def no_network(*a, **k):
         raise AssertionError("network access attempted")
@@ -155,7 +156,7 @@ def test_real_model_loads_and_suggests_offline(tmp_path, monkeypatch):
 
 def test_real_model_penguin_purpose_mapping(tmp_path):
     pytest.importorskip("wordllama")
-    from src.advisor import default_advisor
+    from dataguard.ai.wordllama_backend import default_advisor
     try:
         adv = default_advisor(cache_dir=tmp_path / "cache")
     except AdvisorUnavailable as exc:

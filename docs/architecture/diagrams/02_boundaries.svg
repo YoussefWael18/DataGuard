@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1010" width="1200" height="1010" role="img" aria-label="Trust boundaries: everything runs on one machine, with one optional download"><rect width="1200" height="1010" fill="#dcdbd6"/>
+<rect x="40" y="70" width="850" height="900" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="10"/>
+<rect x="40" y="34" width="219.84" height="40" fill="#0c0c0c"/>
+<text x="149.92000000000002" y="62" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#f4f3ef" text-anchor="middle" data-mx="211.84">YOUR MACHINE</text>
+<rect x="80" y="130" width="340" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="100" y="168" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="308">Browser</text>
+<text x="100" y="196" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">One page, plain files,</text>
+<text x="100" y="224" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">nothing from other sites</text>
+<text x="100" y="252" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="310">gui/static/</text>
+<rect x="510" y="130" width="340" height="140" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="4"/>
+<text x="530" y="168" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#dcdbd6" text-anchor="start" data-mx="308">Local server</text>
+<text x="530" y="196" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="310">127.0.0.1:8600 only.</text>
+<text x="530" y="224" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="310">No login: one person</text>
+<text x="530" y="252" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="310">gui/server.py</text>
+<path d="M510 185L493.0 174.8L493.0 195.2Z" fill="#0c0c0c"/>
+<path d="M420.0 185.0L496.4 185.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<path d="M420 225L437.0 235.2L437.0 214.8Z" fill="#0c0c0c"/>
+<path d="M510.0 225.0L433.6 225.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="510" y="360" width="340" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="530" y="398" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="308">Engine</text>
+<text x="530" y="426" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">Rows stay in memory</text>
+<text x="530" y="454" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">unless you ask</text>
+<text x="530" y="482" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="310">pipeline/</text>
+<path d="M680 360L669.8 343.0L690.2 343.0Z" fill="#0c0c0c"/>
+<path d="M680.0 270.0L680.0 346.4" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="80" y="360" width="340" height="140" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="100" y="398" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="308">Command line</text>
+<text x="100" y="426" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">The same engine,</text>
+<text x="100" y="454" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">no server needed</text>
+<text x="100" y="482" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="310">app.py</text>
+<path d="M510 430L493.0 419.8L493.0 440.2Z" fill="#0c0c0c"/>
+<path d="M420.0 430.0L496.4 430.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="80" y="590" width="340" height="150" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<rect x="78" y="588" width="16" height="154" fill="#ff4d1c"/>
+<text x="110" y="628" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="298">Run folders</text>
+<text x="110" y="656" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="300">Hashes, lineage, decisions.</text>
+<text x="110" y="684" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="300">Data rows: off by default</text>
+<text x="110" y="722" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="300">outputs/runs/</text>
+<path d="M250 590L239.8 573.0L260.2 573.0Z" fill="#0c0c0c"/>
+<path d="M595.0 500.0L595.0 545.0L250.0 545.0L250.0 576.4" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="510" y="590" width="340" height="150" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4" stroke-dasharray="4 8"/>
+<text x="530" y="628" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="308">AI models</text>
+<text x="530" y="656" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">Checked against a fixed</text>
+<text x="530" y="684" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">SHA-256 at every load</text>
+<text x="530" y="722" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="310">models/</text>
+<path d="M740 500L750.2 517.0L729.8 517.0Z" fill="#0c0c0c"/>
+<path d="M740.0 590.0L740.0 513.6" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
+<rect x="80" y="800" width="770" height="130" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="4"/>
+<text x="100" y="836" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="800" fill="#0c0c0c" text-anchor="start">What the AI is given</text>
+<text x="100" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="730">Purpose text, policy wordings, output names and column names.</text>
+<text x="100" y="898" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="730">Never a data row. Any other type of input raises an error.</text>
+<rect x="950" y="130" width="215" height="190" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="970" y="168" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="183">Other sites</text>
+<text x="970" y="196" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="185">Refused: unknown</text>
+<text x="970" y="224" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="185">Host name, or no</text>
+<text x="970" y="252" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="185">X-DataGuard</text>
+<path d="M950.0 200.0L866.0 200.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M888 178L932 222M932 178L888 222" stroke="#ff4d1c" stroke-width="10"/>
+<rect x="950" y="590" width="215" height="190" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
+<text x="970" y="628" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="183">Hugging Face</text>
+<text x="970" y="656" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="185">Once, on request:</text>
+<text x="970" y="684" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="185">models pull</text>
+<text x="970" y="712" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="185">About 400 MB</text>
+<path d="M850 665L867.0 675.2L867.0 654.8Z" fill="#0c0c0c"/>
+<path d="M950.0 665.0L863.6 665.0" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter" stroke-dasharray="12 8"/>
+<text x="1057" y="840" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#0c0c0c" text-anchor="middle">The only</text>
+<text x="1057" y="866" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#0c0c0c" text-anchor="middle">network use</text>
+</svg>

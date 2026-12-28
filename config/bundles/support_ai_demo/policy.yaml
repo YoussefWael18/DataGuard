@@ -1,0 +1,72 @@
+# DataGuard AI policy: how purposes are matched and which fields are restricted.
+# Research prototype only. This is NOT a legal compliance policy.
+policy_version: "1.0"
+
+# Extra uses on top of the manifest lists (used to model policy changes).
+allowed_uses_extra: []
+forbidden_uses_extra: []
+removed_allowed_uses: []
+
+# Known alternative wordings for each use (matched after normalisation).
+aliases:
+  allowed:
+    support analytics:
+      - customer support analytics
+      - support performance analytics
+      - support quality improvement
+      - improve support quality
+      - measure service performance
+      - service performance measurement
+      - ticket analytics
+    response-time analysis:
+      - response time analysis
+      - analyze response times
+      - first response time reporting
+      - response time analytics
+    resolution-time analysis:
+      - resolution time analysis
+      - analyze resolution times
+      - time to resolution reporting
+    customer-satisfaction reporting:
+      - csat reporting
+      - customer satisfaction analysis
+      - satisfaction score reporting
+      - satisfaction reporting
+  forbidden:
+    advertising targeting:
+      - ad targeting
+      - targeted advertising
+      - ad personalization
+      - personalized advertising
+      - marketing targeting
+    selling customer profiles:
+      - sell customer data
+      - selling customer data
+      - sell customer information
+      - sale of customer profiles
+    employee surveillance:
+      - employee monitoring
+      - monitor employees
+      - staff monitoring
+      - agent surveillance
+
+# Conservative keyword rule for forbidden purposes. A keyword token matches a
+# purpose token exactly, or as a prefix when the keyword token has >= 5 letters.
+forbidden_keywords:
+  - advertis
+  - surveil
+  - sell
+  - selling
+  - sale of
+  - data broker
+  - monitor employee
+  - employee monitor
+
+# Fields that an allowed purpose should not need. Using them is a drift warning.
+restricted_fields:
+  - email
+  - phone
+  - purchase_history
+
+# Decision when an otherwise-compatible operation uses restricted/unknown fields.
+field_violation_decision: WARN

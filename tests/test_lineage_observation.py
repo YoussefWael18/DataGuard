@@ -1,9 +1,9 @@
 """Stage-2 checks: failed operations, undeclared field access, uninstrumented intermediate steps."""
 import copy
 
-from src.pipeline import run_pipeline
-from src.purpose_taint import detect_propagated, effective_policy
-from src.runtime_lineage import RuntimeLineageRecorder
+from dataguard.pipeline import run_pipeline
+from dataguard.propagation import detect_propagated, effective_policy
+from dataguard.lineage import RuntimeLineageRecorder
 
 
 def _roots(manifest, policy, source="observed"):
@@ -82,7 +82,7 @@ def test_downstream_publish_edges_are_declared_even_when_run_observed(manifest, 
 
 # helpers ---------------------------------------------------------------------
 def _graph(ops):
-    from src.pipeline import base_steps, build_lineage, operation_steps
+    from dataguard.pipeline import base_steps, build_lineage, operation_steps
     steps = base_steps("customer_support_data")
     for op in ops:
         steps += operation_steps(op, "customer_support_data")

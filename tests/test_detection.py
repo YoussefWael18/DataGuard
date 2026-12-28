@@ -1,11 +1,11 @@
 import pytest
 
-from src.baselines import lineage_only_check, rule_only_check
-from src.data_generator import COLUMNS
-from src.evidence import build_evidence, replay_evidence
-from src.policy import merge_policy
-from src.purpose_detector import check_operation, prepare_policy
-from src.reports import result_to_markdown, summary_markdown, write_result_reports
+from dataguard.detection.baselines import lineage_only_check, rule_only_check
+from dataguard.ingestion.data_generator import COLUMNS
+from dataguard.evidence.records import build_evidence, replay_evidence
+from dataguard.policy.policy import merge_policy
+from dataguard.detection.direct import check_operation, prepare_policy
+from dataguard.evidence.reports import result_to_markdown, summary_markdown, write_result_reports
 
 
 def op(**kw):

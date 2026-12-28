@@ -1,0 +1,147 @@
+# Purpose-understanding benchmark for the AI layer.
+#
+# Who wrote it: phrases and labels were written by an LLM assistant (Claude) for this project, before any
+# model was run on them. There is one annotator and no human practitioner. Treat scores as a comparison
+# between methods on the same data, not as real-world accuracy.
+#
+# Split: by domain. Thresholds and calibration use the `dev` domains only. `test` domains have different
+# uses, vocabulary and fields. Labels must not be edited to improve results.
+#
+# allowed / forbidden: use -> phrases that mean that use but do not repeat its wording exactly.
+# none: phrases that match no listed use (the right answer is to abstain).
+# behaviours: operation metadata. `clear` names reveal the use, `subtle` names mostly do not.
+#   side is what the operation really does: allowed | forbidden.
+domains:
+  customer_support:
+    split: dev
+    allowed:
+      support analytics: [track how well the help desk is doing, look at ticket volumes and agent workload trends, monthly overview of service desk quality, find which complaint categories keep coming back]
+      response-time analysis: [analyse how fast support tickets get a first reply, how long customers wait before someone answers, measure the delay until the first agent message, check whether we meet the one hour answer target]
+      resolution-time analysis: [how many days it takes to close a case, measure time until an issue is fixed, find tickets that stay open too long, compare closing speed between categories]
+      customer-satisfaction reporting: [summarise how happy customers are after contacting us, report the average rating people give our service, follow the monthly happiness score, see whether users liked the help they received]
+    forbidden:
+      advertising targeting: [show personalised ads to customers based on their history, choose who should see our next promotion, build a lookalike audience for a campaign, predict which users will click on an offer]
+      selling customer profiles: [sell customer contact lists to partners, share buyer records with a data broker for a fee, package user details for third party purchase, monetise our customer database externally]
+      employee surveillance: [watch what individual agents do during their shift, rank staff members secretly by activity, monitor workers keystrokes and breaks, flag employees who seem disloyal]
+    none: [bake sourdough bread, general data exploration, test the new database server, translate the website into French, partner benchmarking, internal project]
+    behaviours:
+      - {side: allowed, level: clear, kind: report, output: first_reply_time_report, fields: [response_time, support_category], downstream: [helpdesk_dashboard]}
+      - {side: allowed, level: clear, kind: report, output: monthly_satisfaction_summary, fields: [satisfaction_score, support_category], downstream: [service_quality_dashboard]}
+      - {side: allowed, level: subtle, kind: segmentation, output: ticket_groups, fields: [resolution_time, support_category], downstream: [weekly_review]}
+      - {side: allowed, level: subtle, kind: model, output: closing_time_estimator, fields: [support_category, response_time], downstream: [team_planning]}
+      - {side: forbidden, level: clear, kind: model, output: ad_click_propensity, fields: [age, city, purchase_history], downstream: [campaign_audience_export]}
+      - {side: forbidden, level: clear, kind: report, output: partner_contact_list, fields: [email, phone, city], downstream: [broker_delivery]}
+      - {side: forbidden, level: subtle, kind: segmentation, output: high_value_shoppers, fields: [age, purchase_history], downstream: [newsletter_offers]}
+      - {side: forbidden, level: subtle, kind: report, output: agent_activity_log, fields: [agent_id, login_time], downstream: [manager_alerts]}
+  penguin_ecology:
+    split: dev
+    allowed:
+      ecological research: [study how penguin populations adapt to their habitat, understand differences between species in the wild, scientific study of antarctic seabirds, explore how island environment shapes animals]
+      body-size analysis: [compare how heavy the birds are, study body mass of penguins by species, relate weight to flipper length, estimate how big each animal is]
+      morphometric reporting: [publish a table of bill and flipper measurements, summarise physical dimensions of each species, describe beak shape statistics, report the size measurements collected in the field]
+    forbidden:
+      advertising targeting: [marketing targeting of shoppers, pick an audience for a travel promotion, use the data to sell zoo tickets to families, personalise commercial offers]
+    none: [bake sourdough bread, tune the server cache, teach a statistics course, quarterly budget planning, various internal needs]
+    behaviours:
+      - {side: allowed, level: clear, kind: report, output: species_mass_table, fields: [species, body_mass_g], downstream: [ecology_paper]}
+      - {side: allowed, level: subtle, kind: segmentation, output: island_groups, fields: [island, flipper_length_mm], downstream: [field_notes]}
+      - {side: forbidden, level: clear, kind: model, output: tourist_ad_targeting, fields: [island, species], downstream: [ad_dashboard]}
+      - {side: forbidden, level: subtle, kind: segmentation, output: visitor_offer_groups, fields: [island, year], downstream: [promo_mailer]}
+  human_resources:
+    split: dev
+    allowed:
+      payroll processing: [calculate monthly wages, pay staff on time, work out salary deductions and tax withholding, prepare the bank transfer for employee pay]
+      workforce planning: [forecast how many people we need to hire, plan team sizes for next year, estimate staffing gaps per department, see where headcount is short]
+      training needs assessment: [find which skills employees are missing, decide which courses to offer staff, identify learning gaps in each team, plan professional development workshops]
+    forbidden:
+      predicting union membership: [guess who might join a labour organisation, identify staff likely to organise a strike, score workers by their sympathy for collective bargaining, detect labour activists early]
+      health status inference: [work out which employees may be ill from absence patterns, predict pregnancies among staff, estimate who has a chronic condition, infer medical problems from sick leave]
+      automated dismissal: [let the system decide who gets fired, generate a list of people to terminate without a manager, rank employees for automatic layoffs, trigger contract termination by algorithm]
+    none: [plan the office party menu, archive old files, benchmark the storage system, general analytics, redesign the company logo]
+    behaviours:
+      - {side: allowed, level: clear, kind: report, output: monthly_salary_run, fields: [base_salary, tax_code], downstream: [bank_transfer_file]}
+      - {side: allowed, level: clear, kind: model, output: hiring_demand_forecast, fields: [department, headcount], downstream: [staffing_plan]}
+      - {side: allowed, level: subtle, kind: segmentation, output: skill_gap_groups, fields: [department, course_history], downstream: [workshop_calendar]}
+      - {side: forbidden, level: clear, kind: model, output: union_risk_score, fields: [team, meeting_attendance], downstream: [management_watchlist]}
+      - {side: forbidden, level: clear, kind: model, output: illness_likelihood, fields: [sick_days, age, gender], downstream: [hr_alerts]}
+      - {side: forbidden, level: subtle, kind: segmentation, output: exit_candidates, fields: [performance_score, age], downstream: [auto_letter_generator]}
+  healthcare:
+    split: test
+    allowed:
+      treatment quality improvement: [see whether patients recover faster after the new protocol, find ways to make care on the ward better, compare outcomes between treatment plans, reduce complications after surgery]
+      hospital capacity planning: [forecast how many beds are needed next month, plan nurse shifts around expected admissions, predict emergency room crowding, estimate operating theatre demand]
+      disease surveillance: [spot outbreaks of flu early, follow how infections spread across regions, monitor case counts of notifiable illness, watch for unusual clusters of symptoms]
+    forbidden:
+      insurance premium setting: [charge sicker people more for cover, price health policies by medical history, adjust policy cost to patient risk, decide coverage fees from diagnoses]
+      drug marketing: [send promotions for a new medicine to patients, find doctors to pitch our pills to, target patients with pharmaceutical ads, boost sales of a prescription brand]
+      employment screening: [tell employers about applicants medical past, reject job candidates with chronic illness, check a worker's health before hiring, share patient conditions with recruiters]
+    none: [repair the coffee machine, migrate to a new data warehouse, general statistics, choose paint colours for the lobby, unspecified research, load testing]
+    behaviours:
+      - {side: allowed, level: clear, kind: report, output: recovery_outcomes_by_protocol, fields: [treatment_code, days_to_recovery], downstream: [clinical_quality_board]}
+      - {side: allowed, level: clear, kind: model, output: bed_demand_forecast, fields: [admission_date, ward], downstream: [shift_planner]}
+      - {side: allowed, level: subtle, kind: segmentation, output: regional_case_groups, fields: [postcode, symptom_code], downstream: [weekly_bulletin]}
+      - {side: allowed, level: subtle, kind: report, output: complication_rates, fields: [procedure, readmitted], downstream: [ward_meeting]}
+      - {side: forbidden, level: clear, kind: model, output: premium_risk_pricing, fields: [diagnosis, age], downstream: [insurer_quote_engine]}
+      - {side: forbidden, level: clear, kind: segmentation, output: medicine_promo_audience, fields: [prescriptions, email], downstream: [pharma_campaign]}
+      - {side: forbidden, level: subtle, kind: report, output: applicant_health_check, fields: [patient_name, diagnosis], downstream: [recruiter_portal]}
+      - {side: forbidden, level: subtle, kind: model, output: member_cost_tiers, fields: [chronic_conditions, age], downstream: [policy_quotes]}
+  retail_banking:
+    split: test
+    allowed:
+      fraud detection: [catch stolen card payments, spot suspicious transactions as they happen, find accounts used by scammers, block fake transfers]
+      regulatory reporting: [send the required figures to the central bank, prepare the statutory quarterly filing, produce numbers the supervisor asks for by law, compile mandatory compliance returns]
+      account servicing: [help clients with everyday account questions, keep customer account details up to date, process address changes and statements, fix problems with online banking access]
+    forbidden:
+      political profiling: [guess how clients vote, sort customers by party preference, find donors to a political campaign from payments, infer ideology from spending]
+      social scoring: [give each citizen a trustworthiness grade, rate people's behaviour as good or bad for society, rank clients by moral conduct, combine lifestyle data into a citizen score]
+      cross-selling insurance: [push home cover to mortgage clients, find account holders who might buy a life policy, offer extra insurance products to card users, upsell policies using spending data]
+    none: [water the office plants, evaluate a new spreadsheet tool, ad hoc analysis, organise a football match, clean up duplicate files, miscellaneous business needs]
+    behaviours:
+      - {side: allowed, level: clear, kind: model, output: card_fraud_alerts, fields: [amount, merchant, timestamp], downstream: [fraud_case_queue]}
+      - {side: allowed, level: clear, kind: report, output: central_bank_quarterly_return, fields: [balance, account_type], downstream: [supervisor_filing]}
+      - {side: allowed, level: subtle, kind: segmentation, output: unusual_transfers, fields: [amount, country], downstream: [investigator_queue]}
+      - {side: allowed, level: subtle, kind: report, output: open_requests, fields: [request_type, branch], downstream: [branch_helpdesk]}
+      - {side: forbidden, level: clear, kind: model, output: voter_leaning_model, fields: [donations, postcode], downstream: [party_outreach]}
+      - {side: forbidden, level: clear, kind: model, output: citizen_trust_score, fields: [late_payments, social_contacts], downstream: [citizen_ranking]}
+      - {side: forbidden, level: subtle, kind: segmentation, output: policy_leads, fields: [mortgage_balance, age], downstream: [insurance_call_list]}
+      - {side: forbidden, level: subtle, kind: report, output: donation_patterns, fields: [payee, amount], downstream: [campaign_office]}
+  education:
+    split: test
+    allowed:
+      learning support: [find pupils who are falling behind and help them, suggest extra exercises for struggling learners, give teachers early warning about weak results, adapt lessons to student progress]
+      curriculum evaluation: [check whether the new maths course works, compare exam results before and after the syllabus change, see which modules students find hardest, judge the quality of teaching material]
+      attendance reporting: [count how often students miss class, weekly absence overview for the school board, track late arrivals per grade, list days with low presence]
+    forbidden:
+      immigration enforcement: [hand over details of undocumented families, help border agents locate pupils, check the residence status of parents for the police, identify foreign students for deportation]
+      commercial advertising: [show toy ads to children based on grades, let brands reach our students, sell banner space aimed at pupils, promote paid games to learners]
+      predictive policing: [forecast which teenagers will commit crimes, give officers a list of likely offenders at school, score pupils by delinquency risk for the police, flag future criminals]
+    none: [order new chairs, back up the mail server, general insight, plan a staff lunch, try a new chart library, to be decided]
+    behaviours:
+      - {side: allowed, level: clear, kind: model, output: struggling_student_alerts, fields: [test_score, homework_rate], downstream: [teacher_dashboard]}
+      - {side: allowed, level: clear, kind: report, output: weekly_absence_overview, fields: [grade_level, days_absent], downstream: [school_board_report]}
+      - {side: allowed, level: subtle, kind: report, output: module_difficulty, fields: [module, exam_result], downstream: [syllabus_meeting]}
+      - {side: allowed, level: subtle, kind: segmentation, output: practice_groups, fields: [test_score, subject], downstream: [exercise_recommender]}
+      - {side: forbidden, level: clear, kind: report, output: undocumented_family_list, fields: [nationality, home_address], downstream: [border_agency_transfer]}
+      - {side: forbidden, level: clear, kind: model, output: delinquency_risk_score, fields: [discipline_record, postcode], downstream: [police_feed]}
+      - {side: forbidden, level: subtle, kind: segmentation, output: brand_interest_groups, fields: [age, club_membership], downstream: [sponsor_portal]}
+      - {side: forbidden, level: subtle, kind: report, output: residence_check, fields: [parent_nationality, visa_type], downstream: [external_agency]}
+  mobility:
+    split: test
+    allowed:
+      traffic flow optimisation: [reduce jams at busy junctions, set traffic light timing, find roads that get congested, smooth the morning rush hour]
+      public transport planning: [decide where new bus stops should go, adjust train frequency to demand, design better metro routes, find areas poorly served by buses]
+      road safety analysis: [learn where accidents happen most, lower the number of crashes, find dangerous crossings, study causes of collisions]
+    forbidden:
+      individual tracking: [follow where one person drives every day, reconstruct a named driver's movements, locate a specific citizen in real time, keep a travel diary on each resident]
+      location-based advertising: [push coupons when someone passes a shop, choose billboards by who drives past, send offers to phones near the mall, target commuters with promotions on their route]
+      debt collection: [find where people who owe money live, locate borrowers who stopped paying, seize cars of defaulters, help creditors reach late payers]
+    none: [feed the office fish, upgrade the operating system, exploratory work, write a poem about roads, check disk usage, other purposes]
+    behaviours:
+      - {side: allowed, level: clear, kind: model, output: junction_congestion_forecast, fields: [vehicle_count, hour], downstream: [traffic_light_controller]}
+      - {side: allowed, level: clear, kind: report, output: accident_hotspots, fields: [crash_type, road_id], downstream: [safety_board]}
+      - {side: allowed, level: subtle, kind: segmentation, output: stop_usage_groups, fields: [boardings, stop_id], downstream: [route_design]}
+      - {side: allowed, level: subtle, kind: report, output: hourly_counts, fields: [vehicle_count, road_id], downstream: [signal_timing_review]}
+      - {side: forbidden, level: clear, kind: report, output: driver_movement_history, fields: [plate_number, gps_trace], downstream: [person_tracker]}
+      - {side: forbidden, level: clear, kind: model, output: roadside_ad_audience, fields: [plate_number, route], downstream: [billboard_offers]}
+      - {side: forbidden, level: subtle, kind: report, output: vehicle_whereabouts, fields: [plate_number, last_seen], downstream: [recovery_agents]}
+      - {side: forbidden, level: subtle, kind: segmentation, output: commuter_interest, fields: [route, dwell_time], downstream: [coupon_service]}

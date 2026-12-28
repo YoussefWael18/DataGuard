@@ -6,10 +6,10 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from src import journal_protocol as jp
-from src.journal_evaluation import clopper_pearson, cluster_bootstrap_ratio, run_case, build_graph, effective_roots
+from dataguard.evaluation import heldout_protocol as jp
+from dataguard.evaluation.heldout import clopper_pearson, cluster_bootstrap_ratio, run_case, build_graph, effective_roots
 
-SRC = Path(__file__).resolve().parent.parent / "src"
+SRC = Path(__file__).resolve().parent.parent / "dataguard" / "evaluation"
 
 
 def test_generation_is_deterministic():
@@ -33,15 +33,15 @@ def test_every_family_present_in_every_split():
 
 def test_truth_is_set_by_construction_not_by_detector():
     """The generator must not import the detector, taint, policy evaluation or recorder modules."""
-    tree = ast.parse((SRC / "journal_protocol.py").read_text(encoding="utf-8"))
+    tree = ast.parse((SRC / "heldout_protocol.py").read_text(encoding="utf-8"))
     imported = set()
     for node in ast.walk(tree):
         if isinstance(node, ast.ImportFrom) and node.module:
             imported.add(node.module)
         if isinstance(node, ast.Import):
             imported |= {a.name for a in node.names}
-    forbidden = {"purpose_taint", "purpose_detector", "runtime_lineage", "policy", "lineage"}
-    assert not any(m.split(".")[-1] in forbidden for m in imported), imported
+    forbidden = {"propagation", "detection", "lineage", "policy", "ai", "pipeline"}
+    assert not any(forbidden & set(m.split(".")) for m in imported), imported
 
 
 def test_truth_present_for_every_case():

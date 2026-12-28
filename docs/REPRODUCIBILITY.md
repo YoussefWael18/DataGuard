@@ -18,11 +18,15 @@ python -m venv .venv
 . .venv/bin/activate            # Windows PowerShell: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 pip install -r requirements-ai.txt
+python app.py models pull        # AI layer only: about 400 MB, checked against pinned SHA-256
 python -m pytest -q -rs
 python app.py generate          # rewrites data/raw/customer_support_data.csv deterministically (same bytes)
 python app.py run               # customer_support bundle, no rows stored
 python app.py run --bundle penguins --run-id penguins-1
 python app.py run --bundle penguins --run-id penguins-2 --advisor
+python app.py run --bundle support_ai_demo --ai guarded --run-id ai-demo
+python app.py ai-eval           # writes outputs/ai_evaluation/ (about 25 s)
+python app.py gui               # web interface on http://127.0.0.1:8600
 python app.py journal-eval      # writes outputs/journal_evaluation/ (results/ holds the shipped copy)
 python app.py demo              # generate + pipeline + legacy 30-case evaluation
 streamlit run dashboard/streamlit_app.py
@@ -40,7 +44,20 @@ Without `requirements-ai.txt` the advisory tests are skipped and `--advisor` pri
 
 Check with `sha256sum <file>` (Linux or macOS) or `Get-FileHash <file>` (PowerShell).
 
-## Verification run
+## Verification of v4 (28 December 2026)
+
+Run in the project's own `.venv` on one Linux (WSL2) machine, not in a separate clean copy.
+
+- Tests: **259 passed, 0 skipped**, with the AI models installed. Without them, the tests that need the real models are skipped.
+- Old and new engine: 163 output files compared, 0 differences (timestamps, timings, environment and evidence IDs left out).
+- `ai-eval` on benchmark SHA-256 `6b9f5a039634d4454c5a8e9f2815c0c9de9a5386a9b12b819bb6235f58027a22`.
+- The web interface was driven in headless Chromium: start a run, playback, asset panel, review, policy what-if and delete. No
+  console errors and no request to another site. Layout checked at 360, 820 and 1440 px. Other browsers were not tested.
+
+## Verification run of v3
+
+The rest of this section describes the previous version.
+
 
 - `python -m pytest -q -rs`: **191 passed, 0 skipped** in the clean environment (the advisory model tests ran; they were not skipped).
 - Each command in the list above was run in that environment. The output is in `docs/verification_log.txt`. The documented
@@ -59,4 +76,4 @@ Check with `sha256sum <file>` (Linux or macOS) or `Get-FileHash <file>` (PowerSh
 - Verified on one Linux machine with Python 3.13. Windows and macOS were not tested.
 - Randomness: the synthetic data uses seed 42; the held-out cases use fixed seeds (1101, 2202, 3303); bootstrap uses seed 20261123.
   Numbers should reproduce exactly on the same versions.
-- The advisory model downloads nothing at runtime, but its installation needs the PyPI package index.
+- The AI models download nothing while a run or review is in progress. Installing needs PyPI, and `models pull` needs Hugging Face.

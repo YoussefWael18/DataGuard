@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1530" width="1200" height="1530" role="img" aria-label="The whole system: four inputs, eleven numbered stages in one winding path, and the results"><rect width="1200" height="1530" fill="#0c0c0c"/>
+<rect x="40" y="36" width="146.4" height="36" fill="#f4f3ef"/>
+<text x="113.2" y="60" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="900" fill="#0c0c0c" text-anchor="middle" data-mx="138.4">YOU BRING</text>
+<rect x="40" y="88" width="268" height="120" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="60" y="126" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="236">Dataset</text>
+<text x="60" y="154" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">CSV, Parquet</text>
+<text x="60" y="182" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">or JSON</text>
+<rect x="324" y="88" width="268" height="120" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="344" y="126" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="236">Manifest</text>
+<text x="344" y="154" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">What it was</text>
+<text x="344" y="182" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">collected for</text>
+<rect x="608" y="88" width="268" height="120" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="628" y="126" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="236">Policy</text>
+<text x="628" y="154" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">Wordings and</text>
+<text x="628" y="182" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">restricted columns</text>
+<rect x="892" y="88" width="268" height="120" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="912" y="126" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="236">Operations</text>
+<text x="912" y="154" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">What to run, and</text>
+<text x="912" y="182" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">the stated purpose</text>
+<path d="M174.0 210.0L174.0 244.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M458.0 210.0L458.0 244.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M742.0 210.0L742.0 244.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M1026.0 210.0L1026.0 244.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M174.0 244.0L1026.0 244.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M174 322L163.8 305.0L184.2 305.0Z" fill="#f4f3ef"/>
+<path d="M174.0 244.0L174.0 308.4" fill="none" stroke="#f4f3ef" stroke-width="5" stroke-linejoin="miter"/>
+<text x="1160" y="290" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="700" fill="#ff4d1c" text-anchor="end">Follow the orange line, 1 to 11</text>
+<path d="M337 407L312.2 392.1L312.2 421.9Z" fill="#ff4d1c"/>
+<path d="M300.0 407.0L317.2 407.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M624 407L599.2 392.1L599.2 421.9Z" fill="#ff4d1c"/>
+<path d="M587.0 407.0L604.2 407.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M911 407L886.2 392.1L886.2 421.9Z" fill="#ff4d1c"/>
+<path d="M874.0 407.0L891.2 407.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M1036.0 560L1021.1 535.2L1050.9 535.2Z" fill="#ff4d1c"/>
+<path d="M1036.0 492.0L1036.0 540.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M874 645L898.8 659.9L898.8 630.1Z" fill="#ff4d1c"/>
+<path d="M911.0 645.0L893.8 645.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M587 645L611.8 659.9L611.8 630.1Z" fill="#ff4d1c"/>
+<path d="M624.0 645.0L606.8 645.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M300 645L324.8 659.9L324.8 630.1Z" fill="#ff4d1c"/>
+<path d="M337.0 645.0L319.8 645.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M175.0 798L160.1 773.2L189.9 773.2Z" fill="#ff4d1c"/>
+<path d="M175.0 730.0L175.0 778.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M337 883L312.2 868.1L312.2 897.9Z" fill="#ff4d1c"/>
+<path d="M300.0 883.0L317.2 883.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<path d="M624 883L599.2 868.1L599.2 897.9Z" fill="#ff4d1c"/>
+<path d="M587.0 883.0L604.2 883.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<rect x="50" y="322" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="50" y="322" width="54" height="46" fill="#ff4d1c"/>
+<text x="77" y="355" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<text x="116" y="356" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Ingest</text>
+<text x="70" y="394" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Read and hash</text>
+<text x="70" y="422" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">the file</text>
+<text x="70" y="474" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">ingestion/</text>
+<rect x="337" y="322" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="337" y="322" width="54" height="46" fill="#ff4d1c"/>
+<text x="364" y="355" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<text x="403" y="356" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Register</text>
+<text x="357" y="394" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Tie the policy to</text>
+<text x="357" y="422" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">this exact file</text>
+<text x="357" y="474" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">policy/</text>
+<rect x="624" y="322" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="624" y="322" width="54" height="46" fill="#ff4d1c"/>
+<text x="651" y="355" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
+<text x="690" y="356" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Clean</text>
+<text x="644" y="394" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Remove duplicates,</text>
+<text x="644" y="422" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">fill gaps</text>
+<text x="644" y="474" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">operations/</text>
+<rect x="911" y="322" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="911" y="322" width="54" height="46" fill="#ff4d1c"/>
+<text x="938" y="355" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">4</text>
+<text x="977" y="356" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Features</text>
+<text x="931" y="394" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Record every</text>
+<text x="931" y="422" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">column that is read</text>
+<text x="931" y="474" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">operations/</text>
+<rect x="911" y="560" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="911" y="560" width="54" height="46" fill="#ff4d1c"/>
+<text x="938" y="593" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">5</text>
+<text x="977" y="594" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Execute</text>
+<text x="931" y="632" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Report, model</text>
+<text x="931" y="660" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">or segment</text>
+<text x="931" y="712" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">operations/</text>
+<rect x="624" y="560" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="624" y="560" width="54" height="46" fill="#ff4d1c"/>
+<text x="651" y="593" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">6</text>
+<text x="690" y="594" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Lineage</text>
+<text x="644" y="632" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Draw the graph:</text>
+<text x="644" y="660" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">seen or only told</text>
+<text x="644" y="712" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">lineage/</text>
+<rect x="337" y="560" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="337" y="560" width="54" height="46" fill="#ff4d1c"/>
+<text x="364" y="593" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">7</text>
+<text x="403" y="594" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Propagate</text>
+<text x="357" y="632" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Push the limits</text>
+<text x="357" y="660" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">to every child</text>
+<text x="357" y="712" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">propagation/</text>
+<rect x="50" y="560" width="250" height="170" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="50" y="560" width="54" height="46" fill="#ff4d1c"/>
+<text x="77" y="593" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">8</text>
+<text x="116" y="594" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="172">Decide</text>
+<text x="70" y="632" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">Exact rules:</text>
+<text x="70" y="660" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">PASS WARN FAIL</text>
+<text x="70" y="712" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="220">propagation/</text>
+<rect x="50" y="798" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4" stroke-dasharray="4 8"/>
+<rect x="50" y="798" width="54" height="46" fill="#ff4d1c"/>
+<text x="77" y="831" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">9</text>
+<text x="116" y="832" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">AI review</text>
+<text x="70" y="870" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Second reader,</text>
+<text x="70" y="898" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">can only be stricter</text>
+<text x="70" y="950" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">ai/</text>
+<rect x="337" y="798" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="337" y="798" width="54" height="46" fill="#ff4d1c"/>
+<text x="364" y="831" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">10</text>
+<text x="403" y="832" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Gate</text>
+<text x="357" y="870" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Record, or hold</text>
+<text x="357" y="898" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">back the output</text>
+<text x="357" y="950" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">enforcement/</text>
+<rect x="624" y="798" width="250" height="170" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="624" y="798" width="54" height="46" fill="#ff4d1c"/>
+<text x="651" y="831" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">11</text>
+<text x="690" y="832" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="172">Evidence</text>
+<text x="644" y="870" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">Seal it, so it can</text>
+<text x="644" y="898" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="220">be judged again</text>
+<text x="644" y="950" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="220">evidence/</text>
+<text x="923" y="836" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#aeada8" text-anchor="start">Dotted = optional</text>
+<text x="923" y="866" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#aeada8" text-anchor="start">White = decides</text>
+<text x="923" y="896" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#aeada8" text-anchor="start">One package per</text>
+<text x="923" y="922" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#aeada8" text-anchor="start">responsibility</text>
+<path d="M600 1064L585.1 1039.2L614.9 1039.2Z" fill="#ff4d1c"/>
+<path d="M749.0 968.0L749.0 1010.0L600.0 1010.0L600.0 1044.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
+<rect x="40" y="1018" width="119.2" height="36" fill="#f4f3ef"/>
+<text x="99.6" y="1042" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="900" fill="#0c0c0c" text-anchor="middle" data-mx="111.2">YOU GET</text>
+<rect x="40" y="1068" width="268" height="120" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
+<text x="60" y="1106" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="236">Decision</text>
+<text x="60" y="1134" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="238">PASS, WARN</text>
+<text x="60" y="1162" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="238">or FAIL</text>
+<rect x="324" y="1068" width="268" height="120" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="344" y="1106" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="236">Reason</text>
+<text x="344" y="1134" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">The rules that</text>
+<text x="344" y="1162" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">fired, in words</text>
+<rect x="608" y="1068" width="268" height="120" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="628" y="1106" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="236">Output</text>
+<text x="628" y="1134" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">The file, unless</text>
+<text x="628" y="1162" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="238">it was held back</text>
+<rect x="892" y="1068" width="268" height="120" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<rect x="890" y="1066" width="16" height="124" fill="#ff4d1c"/>
+<text x="922" y="1106" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="226">Evidence</text>
+<text x="922" y="1134" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="228">Replay it now or</text>
+<text x="922" y="1162" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="228">under a new policy</text>
+<path d="M174.0 1190.0L174.0 1262.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M458.0 1190.0L458.0 1262.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M742.0 1190.0L742.0 1262.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M1026.0 1190.0L1026.0 1262.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M174.0 1226.0L1026.0 1226.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
+<rect x="40" y="1262" width="552" height="150" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="60" y="1300" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="520">Web interface</text>
+<text x="60" y="1328" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="522">Pick the data, read the answer,</text>
+<text x="60" y="1356" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="522">see how it was decided</text>
+<text x="60" y="1394" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="522">gui/   workspace/</text>
+<rect x="608" y="1262" width="552" height="150" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
+<text x="628" y="1300" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="520">Command line</text>
+<text x="628" y="1328" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="522">Run, evaluate, check models,</text>
+<text x="628" y="1356" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="522">start the interface</text>
+<text x="628" y="1394" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="522">app.py   cli.py</text>
+<text x="40" y="1470" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="1120">pipeline/ calls the stages in this order. core/ holds hashing and settings used by all.</text>
+<text x="40" y="1500" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="1120">evaluation/ and detection/ measure and compare; they are not part of a normal run.</text>
+</svg>

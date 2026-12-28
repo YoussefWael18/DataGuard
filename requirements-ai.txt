@@ -1,2 +1,5 @@
-wordllama==0.4.0.post1   # optional: advisory model (MIT wheel; weights bundled in the wheel; see docs/AI_FEATURE.md)
+# AI review layer (dataguard/ai). Models are fetched separately, once: python app.py models pull
+onnxruntime>=1.20
+huggingface_hub>=0.30
 tokenizers==0.22.2          # pinned: newer tokenizers (1.x) breaks wordllama 0.4.0.post1
+wordllama==0.4.0.post1      # original advisor, kept for comparison (weights: licence unresolved, see docs/AI_FEATURE.md)

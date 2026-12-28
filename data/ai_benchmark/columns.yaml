@@ -1,0 +1,7 @@
+# Column names labelled personal / not personal. LLM-written, single annotator (see purposes.yaml header).
+dev:
+  personal: [mail, phone_number, tel, street_address, cust_name, employee_id, dob, gender, religion, monthly_salary, iban_code, diagnosis_code, zip_code, ip_addr, passport_no]
+  other: [response_time, resolution_time, satisfaction_score, support_category, purchase_history, created_at, bill_length_mm, bill_depth_mm, flipper_length_mm, body_mass_g, species, island, year, course_history, headcount]
+test:
+  personal: [e_mail, mobile_no, contact_number, home_addr, patient_name, student_id, birth_date, sex, nationality, base_pay, card_number, medical_condition, prescriptions, gps_trace, plate_number, ethnicity, political_party, surname, user_login, blood_type]
+  other: [ward, treatment_code, days_to_recovery, amount, merchant, branch, account_type, module, exam_result, days_absent, vehicle_count, road_id, hour, crash_type, boardings, temperature, status, quantity, product_category, currency]

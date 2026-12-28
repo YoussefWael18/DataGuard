@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from src.evaluation import (APPROACHES, approach_metrics, binary, efficiency_benchmark, evaluate_cases,
+from dataguard.evaluation.regression import (APPROACHES, approach_metrics, binary, efficiency_benchmark, evaluate_cases,
                             load_cases, truth_affected, build_report)
 
 ROOT = Path(__file__).resolve().parent.parent

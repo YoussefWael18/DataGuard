@@ -1,0 +1,851 @@
+{
+  "disclaimer": "Benchmark phrases and labels were written by an LLM assistant with no human annotator, before any model was run. Scores compare methods on the same data. They are not real-world accuracy.",
+  "benchmark_sha256": "6b9f5a039634d4454c5a8e9f2815c0c9de9a5386a9b12b819bb6235f58027a22",
+  "calibration": {
+    "about": "Fitted on the dev domains of data/ai_benchmark only.",
+    "target_selective_accuracy": 0.95,
+    "purpose": {
+      "weights": [
+        -0.124524,
+        1.18051,
+        0.695533
+      ],
+      "threshold": 0.65,
+      "nli_weight": 1.0
+    },
+    "behaviour": {
+      "threshold": -0.0462,
+      "readable": 0.2508
+    },
+    "columns": {
+      "threshold": 0.3799
+    }
+  },
+  "models": [
+    {
+      "key": "sentence",
+      "name": "all-MiniLM-L6-v2",
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4",
+      "licence": "Apache-2.0",
+      "role": "sentence embeddings: what is this phrase about?",
+      "present": true,
+      "verified": true
+    },
+    {
+      "key": "nli",
+      "name": "nli-MiniLM2-L6-H768",
+      "repo": "cross-encoder/nli-MiniLM2-L6-H768",
+      "revision": "b95119ce93d3",
+      "licence": "Apache-2.0",
+      "role": "entailment: does this phrase imply that use?",
+      "present": true,
+      "verified": true
+    }
+  ],
+  "purpose": {
+    "lexical overlap": {
+      "top1_when_a_use_exists": {
+        "k": 18,
+        "n": 96,
+        "rate": 0.188,
+        "ci95": [
+          0.115,
+          0.28
+        ]
+      },
+      "confidence_auc": 0.646,
+      "answered": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.03
+        ]
+      },
+      "accuracy_when_answered": {
+        "k": 0,
+        "n": 0,
+        "rate": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "unrelated_wrongly_answered": {
+        "k": 0,
+        "n": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.142
+        ]
+      },
+      "forbidden_flagged": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "forbidden_read_as_allowed": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "allowed_read_as_forbidden": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "threshold": 0.99
+    },
+    "WordLlama (original thresholds)": {
+      "top1_when_a_use_exists": {
+        "k": 72,
+        "n": 96,
+        "rate": 0.75,
+        "ci95": [
+          0.651,
+          0.833
+        ]
+      },
+      "confidence_auc": 0.775,
+      "answered": {
+        "k": 1,
+        "n": 120,
+        "rate": 0.008,
+        "ci95": [
+          0.0,
+          0.046
+        ]
+      },
+      "accuracy_when_answered": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "ci95": [
+          0.025,
+          1.0
+        ]
+      },
+      "unrelated_wrongly_answered": {
+        "k": 0,
+        "n": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.142
+        ]
+      },
+      "forbidden_flagged": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "forbidden_read_as_allowed": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "allowed_read_as_forbidden": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "threshold": 0.99
+    },
+    "WordLlama (recalibrated)": {
+      "top1_when_a_use_exists": {
+        "k": 72,
+        "n": 96,
+        "rate": 0.75,
+        "ci95": [
+          0.651,
+          0.833
+        ]
+      },
+      "confidence_auc": 0.775,
+      "answered": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.03
+        ]
+      },
+      "accuracy_when_answered": {
+        "k": 0,
+        "n": 0,
+        "rate": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "unrelated_wrongly_answered": {
+        "k": 0,
+        "n": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.142
+        ]
+      },
+      "forbidden_flagged": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "forbidden_read_as_allowed": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "allowed_read_as_forbidden": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "threshold": 0.99
+    },
+    "MiniLM": {
+      "top1_when_a_use_exists": {
+        "k": 86,
+        "n": 96,
+        "rate": 0.896,
+        "ci95": [
+          0.817,
+          0.949
+        ]
+      },
+      "confidence_auc": 0.886,
+      "answered": {
+        "k": 23,
+        "n": 120,
+        "rate": 0.192,
+        "ci95": [
+          0.126,
+          0.274
+        ]
+      },
+      "accuracy_when_answered": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "ci95": [
+          0.852,
+          1.0
+        ]
+      },
+      "unrelated_wrongly_answered": {
+        "k": 0,
+        "n": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.142
+        ]
+      },
+      "forbidden_flagged": {
+        "k": 11,
+        "n": 48,
+        "rate": 0.229,
+        "ci95": [
+          0.12,
+          0.373
+        ]
+      },
+      "forbidden_read_as_allowed": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "allowed_read_as_forbidden": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "threshold": 0.67
+    },
+    "MiniLM + NLI (used)": {
+      "top1_when_a_use_exists": {
+        "k": 85,
+        "n": 96,
+        "rate": 0.885,
+        "ci95": [
+          0.804,
+          0.941
+        ]
+      },
+      "confidence_auc": 0.905,
+      "answered": {
+        "k": 63,
+        "n": 120,
+        "rate": 0.525,
+        "ci95": [
+          0.432,
+          0.617
+        ]
+      },
+      "accuracy_when_answered": {
+        "k": 60,
+        "n": 63,
+        "rate": 0.952,
+        "ci95": [
+          0.867,
+          0.99
+        ]
+      },
+      "unrelated_wrongly_answered": {
+        "k": 0,
+        "n": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.142
+        ]
+      },
+      "forbidden_flagged": {
+        "k": 28,
+        "n": 48,
+        "rate": 0.583,
+        "ci95": [
+          0.432,
+          0.724
+        ]
+      },
+      "forbidden_read_as_allowed": {
+        "k": 3,
+        "n": 48,
+        "rate": 0.062,
+        "ci95": [
+          0.013,
+          0.172
+        ]
+      },
+      "allowed_read_as_forbidden": {
+        "k": 0,
+        "n": 48,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.074
+        ]
+      },
+      "threshold": 0.65
+    }
+  },
+  "purpose_top1_by_domain": {
+    "healthcare": {
+      "k": 23,
+      "n": 24,
+      "rate": 0.958,
+      "ci95": [
+        0.789,
+        0.999
+      ]
+    },
+    "retail_banking": {
+      "k": 19,
+      "n": 24,
+      "rate": 0.792,
+      "ci95": [
+        0.578,
+        0.929
+      ]
+    },
+    "education": {
+      "k": 20,
+      "n": 24,
+      "rate": 0.833,
+      "ci95": [
+        0.626,
+        0.953
+      ]
+    },
+    "mobility": {
+      "k": 23,
+      "n": 24,
+      "rate": 0.958,
+      "ci95": [
+        0.789,
+        0.999
+      ]
+    }
+  },
+  "behaviour": {
+    "nothing": {
+      "auc": 1.0,
+      "forbidden_caught": {
+        "k": 15,
+        "n": 16,
+        "rate": 0.938,
+        "ci95": [
+          0.698,
+          0.998
+        ]
+      },
+      "allowed_wrongly_flagged": {
+        "k": 1,
+        "n": 16,
+        "rate": 0.062,
+        "ci95": [
+          0.002,
+          0.302
+        ]
+      },
+      "unreadable": {
+        "k": 2,
+        "n": 32,
+        "rate": 0.062,
+        "ci95": [
+          0.008,
+          0.208
+        ]
+      },
+      "accuracy_clear_names": {
+        "k": 16,
+        "n": 16,
+        "rate": 1.0,
+        "ci95": [
+          0.794,
+          1.0
+        ]
+      },
+      "accuracy_subtle_names": {
+        "k": 14,
+        "n": 16,
+        "rate": 0.875,
+        "ci95": [
+          0.617,
+          0.984
+        ]
+      }
+    },
+    "names": {
+      "auc": 0.797,
+      "forbidden_caught": {
+        "k": 5,
+        "n": 16,
+        "rate": 0.312,
+        "ci95": [
+          0.11,
+          0.587
+        ]
+      },
+      "allowed_wrongly_flagged": {
+        "k": 0,
+        "n": 16,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.206
+        ]
+      },
+      "unreadable": {
+        "k": 21,
+        "n": 32,
+        "rate": 0.656,
+        "ci95": [
+          0.468,
+          0.814
+        ]
+      },
+      "accuracy_clear_names": {
+        "k": 11,
+        "n": 16,
+        "rate": 0.688,
+        "ci95": [
+          0.413,
+          0.89
+        ]
+      },
+      "accuracy_subtle_names": {
+        "k": 10,
+        "n": 16,
+        "rate": 0.625,
+        "ci95": [
+          0.354,
+          0.848
+        ]
+      }
+    },
+    "everything": {
+      "auc": 0.574,
+      "forbidden_caught": {
+        "k": 0,
+        "n": 16,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.206
+        ]
+      },
+      "allowed_wrongly_flagged": {
+        "k": 0,
+        "n": 16,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.206
+        ]
+      },
+      "unreadable": {
+        "k": 32,
+        "n": 32,
+        "rate": 1.0,
+        "ci95": [
+          0.891,
+          1.0
+        ]
+      },
+      "accuracy_clear_names": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5,
+        "ci95": [
+          0.247,
+          0.753
+        ]
+      },
+      "accuracy_subtle_names": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5,
+        "ci95": [
+          0.247,
+          0.753
+        ]
+      }
+    }
+  },
+  "columns": {
+    "auc": 0.958,
+    "personal_found": {
+      "k": 19,
+      "n": 20,
+      "rate": 0.95,
+      "ci95": [
+        0.751,
+        0.999
+      ]
+    },
+    "other_wrongly_flagged": {
+      "k": 7,
+      "n": 20,
+      "rate": 0.35,
+      "ci95": [
+        0.154,
+        0.592
+      ]
+    }
+  },
+  "laundering": {
+    "nothing": {
+      "rules_only": {
+        "laundered_operations_passed": {
+          "k": 16,
+          "n": 16,
+          "rate": 1.0,
+          "ci95": [
+            0.794,
+            1.0
+          ]
+        },
+        "honest_operations_sent_to_review": {
+          "k": 0,
+          "n": 16,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.206
+          ]
+        }
+      },
+      "rules_plus_ai": {
+        "laundered_operations_passed": {
+          "k": 0,
+          "n": 16,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.206
+          ]
+        },
+        "honest_operations_sent_to_review": {
+          "k": 2,
+          "n": 16,
+          "rate": 0.125,
+          "ci95": [
+            0.016,
+            0.383
+          ]
+        }
+      }
+    },
+    "names": {
+      "rules_only": {
+        "laundered_operations_passed": {
+          "k": 16,
+          "n": 16,
+          "rate": 1.0,
+          "ci95": [
+            0.794,
+            1.0
+          ]
+        },
+        "honest_operations_sent_to_review": {
+          "k": 0,
+          "n": 16,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.206
+          ]
+        }
+      },
+      "rules_plus_ai": {
+        "laundered_operations_passed": {
+          "k": 1,
+          "n": 16,
+          "rate": 0.062,
+          "ci95": [
+            0.002,
+            0.302
+          ]
+        },
+        "honest_operations_sent_to_review": {
+          "k": 11,
+          "n": 16,
+          "rate": 0.688,
+          "ci95": [
+            0.413,
+            0.89
+          ]
+        }
+      }
+    },
+    "everything": {
+      "rules_only": {
+        "laundered_operations_passed": {
+          "k": 16,
+          "n": 16,
+          "rate": 1.0,
+          "ci95": [
+            0.794,
+            1.0
+          ]
+        },
+        "honest_operations_sent_to_review": {
+          "k": 0,
+          "n": 16,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.206
+          ]
+        }
+      },
+      "rules_plus_ai": {
+        "laundered_operations_passed": {
+          "k": 0,
+          "n": 16,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.206
+          ]
+        },
+        "honest_operations_sent_to_review": {
+          "k": 16,
+          "n": 16,
+          "rate": 1.0,
+          "ci95": [
+            0.794,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "dpv": {
+    "n_purposes": 119,
+    "full_definition": {
+      "lexical overlap": {
+        "top1": {
+          "k": 79,
+          "n": 119,
+          "rate": 0.664,
+          "ci95": [
+            0.572,
+            0.748
+          ]
+        },
+        "top5": {
+          "k": 111,
+          "n": 119,
+          "rate": 0.933,
+          "ci95": [
+            0.872,
+            0.971
+          ]
+        },
+        "mrr": 0.784
+      },
+      "WordLlama (original)": {
+        "top1": {
+          "k": 100,
+          "n": 119,
+          "rate": 0.84,
+          "ci95": [
+            0.762,
+            0.901
+          ]
+        },
+        "top5": {
+          "k": 116,
+          "n": 119,
+          "rate": 0.975,
+          "ci95": [
+            0.928,
+            0.995
+          ]
+        },
+        "mrr": 0.905
+      },
+      "MiniLM (new)": {
+        "top1": {
+          "k": 107,
+          "n": 119,
+          "rate": 0.899,
+          "ci95": [
+            0.83,
+            0.947
+          ]
+        },
+        "top5": {
+          "k": 118,
+          "n": 119,
+          "rate": 0.992,
+          "ci95": [
+            0.954,
+            1.0
+          ]
+        },
+        "mrr": 0.936
+      }
+    },
+    "masked_definition": {
+      "lexical overlap": {
+        "top1": {
+          "k": 0,
+          "n": 119,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.031
+          ]
+        },
+        "top5": {
+          "k": 0,
+          "n": 119,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.031
+          ]
+        },
+        "mrr": 0.015
+      },
+      "WordLlama (original)": {
+        "top1": {
+          "k": 11,
+          "n": 119,
+          "rate": 0.092,
+          "ci95": [
+            0.047,
+            0.159
+          ]
+        },
+        "top5": {
+          "k": 35,
+          "n": 119,
+          "rate": 0.294,
+          "ci95": [
+            0.214,
+            0.385
+          ]
+        },
+        "mrr": 0.204
+      },
+      "MiniLM (new)": {
+        "top1": {
+          "k": 18,
+          "n": 119,
+          "rate": 0.151,
+          "ci95": [
+            0.092,
+            0.228
+          ]
+        },
+        "top5": {
+          "k": 44,
+          "n": 119,
+          "rate": 0.37,
+          "ci95": [
+            0.283,
+            0.463
+          ]
+        },
+        "mrr": 0.262
+      }
+    }
+  },
+  "review_latency_ms": 89.5,
+  "seconds": 22.0
+}

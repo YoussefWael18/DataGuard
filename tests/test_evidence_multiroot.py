@@ -1,9 +1,9 @@
 """Stage 3: multi-root evidence replay and the wording of integrity checks."""
 import copy
 
-from src.evidence import build_propagated_evidence, validate_replay
-from src.pipeline import build_lineage
-from src.purpose_taint import detect_propagated, effective_policy
+from dataguard.evidence.records import build_propagated_evidence, validate_replay
+from dataguard.pipeline import build_lineage
+from dataguard.propagation import detect_propagated, effective_policy
 
 
 def _two_root_setup(manifest, policy):

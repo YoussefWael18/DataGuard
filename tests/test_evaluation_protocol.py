@@ -1,8 +1,8 @@
 """Stage 6 guarantees: seeds, interval method, comparators, latency and review burden."""
 import json
 
-import src.journal_protocol as jp
-import src.journal_evaluation as je
+import dataguard.evaluation.heldout_protocol as jp
+import dataguard.evaluation.heldout as je
 
 
 def _digests(split):

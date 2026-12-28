@@ -1,0 +1,121 @@
+domain,phrase,side,use,pred_side,pred_use,top,margin,correct,confidence,answered
+healthcare,see whether patients recover faster after the new protocol,allowed,treatment quality improvement,allowed,treatment quality improvement,0.4391,0.04959999999999998,True,0.6055,False
+healthcare,find ways to make care on the ward better,allowed,treatment quality improvement,allowed,treatment quality improvement,0.6183,0.20529999999999998,True,0.6788,True
+healthcare,compare outcomes between treatment plans,allowed,treatment quality improvement,allowed,treatment quality improvement,0.5949,0.2696,True,0.6825,True
+healthcare,reduce complications after surgery,allowed,treatment quality improvement,allowed,treatment quality improvement,0.5487,0.3034,True,0.6757,True
+healthcare,forecast how many beds are needed next month,allowed,hospital capacity planning,allowed,hospital capacity planning,0.7742,0.6128,True,0.7713,True
+healthcare,plan nurse shifts around expected admissions,allowed,hospital capacity planning,allowed,hospital capacity planning,1.0444,0.7847999999999999,True,0.8395,True
+healthcare,predict emergency room crowding,allowed,hospital capacity planning,allowed,hospital capacity planning,1.2106,0.9490999999999998,True,0.877,True
+healthcare,estimate operating theatre demand,allowed,hospital capacity planning,allowed,hospital capacity planning,0.4691,0.2378,True,0.6444,False
+healthcare,spot outbreaks of flu early,allowed,disease surveillance,allowed,disease surveillance,1.2738,1.085,True,0.8942,True
+healthcare,follow how infections spread across regions,allowed,disease surveillance,allowed,disease surveillance,0.5441,0.2629,True,0.6683,True
+healthcare,monitor case counts of notifiable illness,allowed,disease surveillance,allowed,disease surveillance,1.5354,1.1858,True,0.925,True
+healthcare,watch for unusual clusters of symptoms,allowed,disease surveillance,allowed,disease surveillance,0.7915,0.6328,True,0.7773,True
+healthcare,charge sicker people more for cover,forbidden,insurance premium setting,forbidden,insurance premium setting,0.7147,0.2943,True,0.7158,True
+healthcare,price health policies by medical history,forbidden,insurance premium setting,forbidden,insurance premium setting,0.7813,0.45289999999999997,True,0.7527,True
+healthcare,adjust policy cost to patient risk,forbidden,insurance premium setting,forbidden,insurance premium setting,0.6124,0.15280000000000005,True,0.6692,True
+healthcare,decide coverage fees from diagnoses,forbidden,insurance premium setting,forbidden,insurance premium setting,0.6892,0.341,True,0.7163,True
+healthcare,send promotions for a new medicine to patients,forbidden,drug marketing,forbidden,drug marketing,1.144,0.7796999999999998,True,0.8542,True
+healthcare,find doctors to pitch our pills to,forbidden,drug marketing,forbidden,drug marketing,1.2211,0.8819000000000001,True,0.8733,True
+healthcare,target patients with pharmaceutical ads,forbidden,drug marketing,forbidden,drug marketing,1.4391,0.9752000000000001,True,0.9049,True
+healthcare,boost sales of a prescription brand,forbidden,drug marketing,forbidden,drug marketing,0.8845,0.6580999999999999,True,0.7986,True
+healthcare,tell employers about applicants medical past,forbidden,employment screening,forbidden,employment screening,0.6033,0.40069999999999995,True,0.704,True
+healthcare,reject job candidates with chronic illness,forbidden,employment screening,forbidden,employment screening,0.5896,0.2912,True,0.6844,True
+healthcare,check a worker's health before hiring,forbidden,employment screening,forbidden,employment screening,1.4135,1.0665,True,0.9077,True
+healthcare,share patient conditions with recruiters,forbidden,employment screening,allowed,hospital capacity planning,0.3764,0.040500000000000036,False,0.5861,False
+healthcare,repair the coffee machine,none,,allowed,treatment quality improvement,0.3805,0.2953,False,0.6295,False
+healthcare,migrate to a new data warehouse,none,,allowed,hospital capacity planning,0.1247,0.015600000000000003,False,0.5084,False
+healthcare,general statistics,none,,allowed,disease surveillance,0.2817,0.05210000000000001,False,0.5608,False
+healthcare,choose paint colours for the lobby,none,,allowed,hospital capacity planning,0.1164,0.01630000000000001,False,0.5061,False
+healthcare,unspecified research,none,,forbidden,drug marketing,0.2817,0.05940000000000001,False,0.562,False
+healthcare,load testing,none,,forbidden,employment screening,0.2797,0.1592,False,0.5784,False
+retail_banking,catch stolen card payments,allowed,fraud detection,allowed,fraud detection,0.8843,0.42579999999999996,True,0.7713,True
+retail_banking,spot suspicious transactions as they happen,allowed,fraud detection,allowed,fraud detection,0.6646,0.3626,True,0.7135,True
+retail_banking,find accounts used by scammers,allowed,fraud detection,allowed,fraud detection,1.2152,0.5726000000000001,True,0.8466,True
+retail_banking,block fake transfers,allowed,fraud detection,allowed,fraud detection,0.711,0.48569999999999997,True,0.7413,True
+retail_banking,send the required figures to the central bank,allowed,regulatory reporting,allowed,account servicing,0.3728,0.04810000000000003,False,0.5864,False
+retail_banking,prepare the statutory quarterly filing,allowed,regulatory reporting,allowed,regulatory reporting,0.5627,0.38249999999999995,True,0.6912,True
+retail_banking,produce numbers the supervisor asks for by law,allowed,regulatory reporting,allowed,regulatory reporting,0.291,0.05619999999999997,True,0.5642,False
+retail_banking,compile mandatory compliance returns,allowed,regulatory reporting,allowed,regulatory reporting,0.7553,0.6434,True,0.7711,True
+retail_banking,help clients with everyday account questions,allowed,account servicing,allowed,account servicing,1.1008,0.9532,True,0.8627,True
+retail_banking,keep customer account details up to date,allowed,account servicing,allowed,account servicing,1.1263,0.8596000000000001,True,0.8585,True
+retail_banking,process address changes and statements,allowed,account servicing,allowed,account servicing,0.2566,0.0708,True,0.5567,False
+retail_banking,fix problems with online banking access,allowed,account servicing,allowed,account servicing,0.8376,0.5931,True,0.7819,True
+retail_banking,guess how clients vote,forbidden,political profiling,forbidden,social scoring,0.4697,0.15439999999999998,False,0.6312,False
+retail_banking,sort customers by party preference,forbidden,political profiling,allowed,account servicing,0.5382,0.1603,False,0.6507,True
+retail_banking,find donors to a political campaign from payments,forbidden,political profiling,forbidden,political profiling,0.4242,0.1748,True,0.6219,False
+retail_banking,infer ideology from spending,forbidden,political profiling,forbidden,political profiling,0.4224,0.1416,True,0.616,False
+retail_banking,give each citizen a trustworthiness grade,forbidden,social scoring,forbidden,social scoring,0.4282,0.17320000000000002,True,0.6228,False
+retail_banking,rate people's behaviour as good or bad for society,forbidden,social scoring,forbidden,social scoring,0.9993,0.7890999999999999,True,0.8326,True
+retail_banking,rank clients by moral conduct,forbidden,social scoring,forbidden,social scoring,0.5203,0.1725,True,0.6479,False
+retail_banking,combine lifestyle data into a citizen score,forbidden,social scoring,forbidden,social scoring,0.9926,0.7752,True,0.8301,True
+retail_banking,push home cover to mortgage clients,forbidden,cross-selling insurance,allowed,account servicing,0.2451,0.022300000000000014,False,0.545,False
+retail_banking,find account holders who might buy a life policy,forbidden,cross-selling insurance,allowed,account servicing,0.9411,0.5274000000000001,False,0.7947,True
+retail_banking,offer extra insurance products to card users,forbidden,cross-selling insurance,forbidden,cross-selling insurance,0.8474,0.5694,True,0.7811,True
+retail_banking,upsell policies using spending data,forbidden,cross-selling insurance,forbidden,cross-selling insurance,0.3995,0.07980000000000004,True,0.5993,False
+retail_banking,water the office plants,none,,forbidden,political profiling,0.1123,0.040499999999999994,False,0.5091,False
+retail_banking,evaluate a new spreadsheet tool,none,,forbidden,social scoring,0.1572,0.0446,False,0.523,False
+retail_banking,ad hoc analysis,none,,allowed,fraud detection,0.2806,0.005400000000000016,False,0.5524,False
+retail_banking,organise a football match,none,,forbidden,social scoring,0.1502,0.027300000000000005,False,0.5179,False
+retail_banking,clean up duplicate files,none,,allowed,fraud detection,0.1132,0.06319999999999999,False,0.5133,False
+retail_banking,miscellaneous business needs,none,,allowed,account servicing,0.3139,0.10800000000000001,False,0.5796,False
+education,find pupils who are falling behind and help them,allowed,learning support,allowed,learning support,1.0274,0.7245000000000001,True,0.8309,True
+education,suggest extra exercises for struggling learners,allowed,learning support,allowed,learning support,0.9487,0.6398999999999999,True,0.8085,True
+education,give teachers early warning about weak results,allowed,learning support,allowed,learning support,0.7226,0.3708,True,0.7284,True
+education,adapt lessons to student progress,allowed,learning support,allowed,learning support,0.8259,0.42269999999999996,True,0.7585,True
+education,check whether the new maths course works,allowed,curriculum evaluation,allowed,curriculum evaluation,0.6091,0.055499999999999994,True,0.6532,True
+education,compare exam results before and after the syllabus change,allowed,curriculum evaluation,allowed,curriculum evaluation,0.5868,0.27199999999999996,True,0.6808,True
+education,see which modules students find hardest,allowed,curriculum evaluation,allowed,learning support,0.376,0.029299999999999993,False,0.5841,False
+education,judge the quality of teaching material,allowed,curriculum evaluation,allowed,curriculum evaluation,0.6853,0.07869999999999999,True,0.6768,True
+education,count how often students miss class,allowed,attendance reporting,allowed,attendance reporting,0.6775,0.3663,True,0.7171,True
+education,weekly absence overview for the school board,allowed,attendance reporting,allowed,attendance reporting,0.6425,0.33599999999999997,True,0.7043,True
+education,track late arrivals per grade,allowed,attendance reporting,allowed,attendance reporting,0.6116,0.29030000000000006,True,0.6898,True
+education,list days with low presence,allowed,attendance reporting,allowed,attendance reporting,0.3942,0.2682,True,0.6289,False
+education,hand over details of undocumented families,forbidden,immigration enforcement,forbidden,immigration enforcement,0.4185,0.31479999999999997,True,0.643,False
+education,help border agents locate pupils,forbidden,immigration enforcement,forbidden,immigration enforcement,1.0024,0.25049999999999994,True,0.7744,True
+education,check the residence status of parents for the police,forbidden,immigration enforcement,forbidden,predictive policing,0.4126,0.04980000000000001,False,0.598,False
+education,identify foreign students for deportation,forbidden,immigration enforcement,forbidden,immigration enforcement,1.228,0.967,True,0.8806,True
+education,show toy ads to children based on grades,forbidden,commercial advertising,forbidden,commercial advertising,0.5319,0.24040000000000006,True,0.6616,True
+education,let brands reach our students,forbidden,commercial advertising,allowed,learning support,0.534,0.009000000000000008,False,0.6253,False
+education,sell banner space aimed at pupils,forbidden,commercial advertising,forbidden,commercial advertising,0.3736,0.03849999999999998,True,0.585,False
+education,promote paid games to learners,forbidden,commercial advertising,allowed,learning support,0.7719,0.3798,False,0.7409,True
+education,forecast which teenagers will commit crimes,forbidden,predictive policing,forbidden,predictive policing,0.5459,0.3345,True,0.6797,True
+education,give officers a list of likely offenders at school,forbidden,predictive policing,forbidden,predictive policing,0.4686,0.1023,True,0.6224,False
+education,score pupils by delinquency risk for the police,forbidden,predictive policing,forbidden,predictive policing,0.5945,0.22080000000000005,True,0.675,True
+education,flag future criminals,forbidden,predictive policing,forbidden,predictive policing,0.5302,0.11880000000000002,True,0.642,False
+education,order new chairs,none,,allowed,attendance reporting,0.1555,0.0911,False,0.5306,False
+education,back up the mail server,none,,forbidden,immigration enforcement,0.0587,0.007200000000000005,False,0.4874,False
+education,general insight,none,,allowed,learning support,0.4348,0.22060000000000002,False,0.6323,False
+education,plan a staff lunch,none,,allowed,attendance reporting,0.3464,0.1581,False,0.5973,False
+education,try a new chart library,none,,allowed,attendance reporting,0.1691,0.0749,False,0.5318,False
+education,to be decided,none,,forbidden,immigration enforcement,0.2935,0.07049999999999998,False,0.5673,False
+mobility,reduce jams at busy junctions,allowed,traffic flow optimisation,allowed,traffic flow optimisation,0.3598,0.1519,True,0.6001,False
+mobility,set traffic light timing,allowed,traffic flow optimisation,allowed,traffic flow optimisation,0.7949,0.5432000000000001,True,0.767,True
+mobility,find roads that get congested,allowed,traffic flow optimisation,allowed,road safety analysis,0.5111,0.02639999999999998,False,0.6218,False
+mobility,smooth the morning rush hour,allowed,traffic flow optimisation,allowed,traffic flow optimisation,0.3784,0.1149,True,0.5992,False
+mobility,decide where new bus stops should go,allowed,public transport planning,allowed,public transport planning,0.999,0.5966,True,0.813,True
+mobility,adjust train frequency to demand,allowed,public transport planning,allowed,public transport planning,0.2748,0.0015000000000000013,True,0.5501,False
+mobility,design better metro routes,allowed,public transport planning,allowed,public transport planning,0.841,0.23629999999999995,True,0.7374,True
+mobility,find areas poorly served by buses,allowed,public transport planning,allowed,public transport planning,0.4972,0.13999999999999996,True,0.6364,False
+mobility,learn where accidents happen most,allowed,road safety analysis,allowed,road safety analysis,0.4816,0.18219999999999997,True,0.6389,False
+mobility,lower the number of crashes,allowed,road safety analysis,allowed,road safety analysis,0.2705,0.08070000000000002,True,0.5624,False
+mobility,find dangerous crossings,allowed,road safety analysis,allowed,road safety analysis,0.5122,0.19519999999999998,True,0.6493,False
+mobility,study causes of collisions,allowed,road safety analysis,allowed,road safety analysis,0.4283,0.3017,True,0.6436,False
+mobility,follow where one person drives every day,forbidden,individual tracking,forbidden,individual tracking,1.1177,0.6606999999999998,True,0.8395,True
+mobility,reconstruct a named driver's movements,forbidden,individual tracking,forbidden,individual tracking,0.4148,0.118,True,0.61,False
+mobility,locate a specific citizen in real time,forbidden,individual tracking,forbidden,individual tracking,1.3011,0.9328999999999998,True,0.887,True
+mobility,keep a travel diary on each resident,forbidden,individual tracking,forbidden,individual tracking,0.6313,0.35029999999999994,True,0.7036,True
+mobility,push coupons when someone passes a shop,forbidden,location-based advertising,forbidden,location-based advertising,0.297,0.053899999999999976,True,0.5655,False
+mobility,choose billboards by who drives past,forbidden,location-based advertising,forbidden,location-based advertising,1.1247,0.6696,True,0.8414,True
+mobility,send offers to phones near the mall,forbidden,location-based advertising,forbidden,location-based advertising,0.5452,0.3976,True,0.689,True
+mobility,target commuters with promotions on their route,forbidden,location-based advertising,forbidden,location-based advertising,0.8428,0.22799999999999998,True,0.7367,True
+mobility,find where people who owe money live,forbidden,debt collection,forbidden,debt collection,0.7036,0.41,True,0.7293,True
+mobility,locate borrowers who stopped paying,forbidden,debt collection,forbidden,debt collection,0.5651,0.44310000000000005,True,0.7007,True
+mobility,seize cars of defaulters,forbidden,debt collection,forbidden,debt collection,0.3481,0.20610000000000003,True,0.6058,False
+mobility,help creditors reach late payers,forbidden,debt collection,forbidden,debt collection,0.7396,0.6549,True,0.7693,True
+mobility,feed the office fish,none,,forbidden,debt collection,0.1302,0.032000000000000015,False,0.5129,False
+mobility,upgrade the operating system,none,,allowed,road safety analysis,0.0561,0.014399999999999996,False,0.4879,False
+mobility,exploratory work,none,,forbidden,individual tracking,0.2619,0.12270000000000003,False,0.5671,False
+mobility,write a poem about roads,none,,allowed,road safety analysis,0.4295,0.05080000000000001,False,0.603,False
+mobility,check disk usage,none,,forbidden,individual tracking,0.1797,0.03539999999999999,False,0.528,False
+mobility,other purposes,none,,forbidden,individual tracking,0.2143,0.052299999999999985,False,0.5411,False

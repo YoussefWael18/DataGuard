@@ -1,6 +1,6 @@
 import pytest
 
-from src.policy import (PolicyError, build_use_index, effective_uses, forbidden_keyword_hit,
+from dataguard.policy.policy import (PolicyError, build_use_index, effective_uses, forbidden_keyword_hit,
                         load_policy, merge_policy, normalize, similarity)
 
 

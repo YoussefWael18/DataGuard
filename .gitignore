@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 
 # virtual environments (never ship these)
+.env
 .venv/
 venv/
 env/
@@ -12,6 +13,7 @@ env/
 outputs/
 
 # model caches and downloads (the advisory model is installed by pip, not stored here)
+models/
 *.safetensors
 .cache/
 

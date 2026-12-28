@@ -3,10 +3,11 @@ import json
 import pandas as pd
 import pytest
 
-from src.data_generator import generate_customer_support_data, inject_quality_issues, save_raw
-from src.evidence import replay_evidence
-from src.manifest import ManifestError, load_yaml
-from src.pipeline import MODES, clean_data, run_operation_work, run_pipeline
+from dataguard.ingestion.data_generator import generate_customer_support_data, inject_quality_issues, save_raw
+from dataguard.evidence.records import replay_evidence
+from dataguard.policy.manifest import ManifestError, load_yaml
+from dataguard.operations import clean_data, run_operation_work
+from dataguard.pipeline import MODES, run_pipeline
 
 
 def _run(raw_csv, manifest, policy, scenario_ops, tmp_path, mode="full", **kw):

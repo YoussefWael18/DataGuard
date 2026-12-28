@@ -1,4 +1,6 @@
-"""DataGuard AI run workspace.  Run with:  streamlit run dashboard/streamlit_app.py
+"""Original dashboard, kept for reference. The current interface is `python app.py gui` (dataguard/gui/).
+
+Run with:  streamlit run dashboard/streamlit_app.py
 
 Pages: Start/Input · Preflight · Run · Operations · Findings · Impact/Lineage · Evidence/Review · Evaluation.
 Everything runs locally and offline. Uploaded data is read into memory, analysed in a run folder under
@@ -16,13 +18,13 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.evidence import replay_evidence  # noqa: E402
-from src.input_loader import InputFormatError, SUPPORTED_FORMATS, DEFAULT_MAX_BYTES  # noqa: E402
-from src.manifest import load_bundle  # noqa: E402
-from src.run_workspace import (delete_run, execute_run, list_runs, load_run, preflight, preflight_blocked,  # noqa: E402
+from dataguard.evidence.records import replay_evidence  # noqa: E402
+from dataguard.ingestion.input_loader import InputFormatError, SUPPORTED_FORMATS, DEFAULT_MAX_BYTES  # noqa: E402
+from dataguard.policy.manifest import load_bundle  # noqa: E402
+from dataguard.workspace.runs import (delete_run, execute_run, list_runs, load_run, preflight, preflight_blocked,  # noqa: E402
                                prepare_input, run_markdown, save_review)
-from src.runtime_lineage import new_run_id  # noqa: E402
-from src.utils import read_json  # noqa: E402
+from dataguard.lineage import new_run_id  # noqa: E402
+from dataguard.core.utils import read_json  # noqa: E402
 
 OUT = ROOT / "outputs"
 PAGES = ["1 Start / Input", "2 Preflight", "3 Run", "4 Operations", "5 Findings",
@@ -196,7 +198,8 @@ elif page == PAGES[2]:
                     with st.spinner("Running the pipeline…"):
                         advisor = None
                         if advise:
-                            from src.advisor import AdvisorUnavailable, default_advisor
+                            from dataguard.ai.errors import AdvisorUnavailable
+                            from dataguard.ai.wordllama_backend import default_advisor
                             try:
                                 advisor = default_advisor()
                             except AdvisorUnavailable as exc:

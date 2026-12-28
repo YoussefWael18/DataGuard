@@ -1,8 +1,8 @@
 import pandas as pd
 import pytest
 
-from src.data_generator import COLUMNS, generate_customer_support_data, inject_quality_issues
-from src.manifest import ManifestError, file_sha256, load_manifest, validate_manifest
+from dataguard.ingestion.data_generator import COLUMNS, generate_customer_support_data, inject_quality_issues
+from dataguard.policy.manifest import ManifestError, file_sha256, load_manifest, validate_manifest
 
 
 def test_generation_is_deterministic_and_has_columns():

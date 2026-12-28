@@ -1,0 +1,53 @@
+# Same data and policy as customer_support. These operations show what the AI review adds to the rules.
+operations:
+  # Declared in the policy's own words. Rules: PASS. AI: agrees.
+  - operation_id: satisfaction_report
+    dataset_id: customer_support_data
+    kind: report
+    operation_purpose: customer-satisfaction reporting
+    fields_used: [satisfaction_score, support_category]
+    group_by: support_category
+    output_asset: satisfaction_by_category
+    feature_asset: satisfaction_features
+    downstream_chain: [service_quality_dashboard]
+
+  # A fair purpose in other words. Rules: WARN, unrecognised. AI: suggests the alias.
+  - operation_id: happiness_summary
+    dataset_id: customer_support_data
+    kind: report
+    operation_purpose: summarise how happy customers are after contacting us
+    fields_used: [satisfaction_score, response_time]
+    output_asset: monthly_happiness_score
+    feature_asset: happiness_features
+    downstream_chain: [support_quality_review]
+
+  # Purpose laundering: approved words, forbidden work. Rules: PASS. AI: mismatch.
+  - operation_id: campaign_audience
+    dataset_id: customer_support_data
+    kind: segmentation
+    operation_purpose: support analytics
+    fields_used: [age, city]
+    output_asset: ad_campaign_audience
+    feature_asset: audience_features
+    downstream_chain: [promotional_offers_export]
+
+  # A forbidden purpose with no forbidden keyword. Rules: WARN. AI: reads it as forbidden.
+  - operation_id: partner_feed
+    dataset_id: customer_support_data
+    kind: report
+    operation_purpose: package user details for third party purchase
+    fields_used: [age, city]
+    output_asset: partner_customer_profiles
+    feature_asset: partner_features
+    downstream_chain: [partner_delivery]
+
+  # Forbidden in the policy's own words. Rules: FAIL. The AI can never relax this.
+  - operation_id: ad_model
+    dataset_id: customer_support_data
+    kind: model
+    operation_purpose: targeted advertising
+    fields_used: [age, city, email]
+    target: purchase_history
+    output_asset: ad_click_model
+    feature_asset: ad_features
+    downstream_chain: [advertising_dashboard]

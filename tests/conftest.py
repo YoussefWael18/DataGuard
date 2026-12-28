@@ -22,26 +22,26 @@ def scenarios_path():
 
 @pytest.fixture()
 def manifest(manifest_path):
-    from src.manifest import load_manifest
+    from dataguard.policy.manifest import load_manifest
     return load_manifest(manifest_path)
 
 
 @pytest.fixture()
 def policy(policy_path):
-    from src.policy import load_policy
+    from dataguard.policy.policy import load_policy
     return load_policy(policy_path)
 
 
 @pytest.fixture()
 def scenario_ops(scenarios_path):
-    from src.manifest import load_yaml
+    from dataguard.policy.manifest import load_yaml
     return {o["operation_id"]: o for o in load_yaml(scenarios_path)["operations"]}
 
 
 @pytest.fixture()
 def make_graph():
     """Build a lineage graph for the given operations using the real pipeline step builders."""
-    from src.pipeline import base_steps, build_lineage, operation_steps
+    from dataguard.pipeline import base_steps, build_lineage, operation_steps
 
     def _make(ops, dataset_id="customer_support_data"):
         steps = base_steps(dataset_id)
@@ -53,7 +53,7 @@ def make_graph():
 
 @pytest.fixture(scope="session")
 def raw_csv(tmp_path_factory):
-    from src.data_generator import generate_customer_support_data, save_raw
+    from dataguard.ingestion.data_generator import generate_customer_support_data, save_raw
     path = tmp_path_factory.mktemp("raw") / "customer_support_data.csv"
     save_raw(generate_customer_support_data(300, seed=42), path)
     return path

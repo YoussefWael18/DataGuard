@@ -1,7 +1,8 @@
 import pytest
 
-from src.impact_analysis import attach_impact, get_affected_assets, impact_report
-from src.lineage import LineageGraph, draw_lineage
+from dataguard.lineage.impact import attach_impact, get_affected_assets, impact_report
+from dataguard.lineage.graph import LineageGraph
+from dataguard.lineage.render import draw_lineage
 
 
 @pytest.fixture()

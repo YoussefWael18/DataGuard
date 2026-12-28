@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1230" width="1200" height="1230" role="img" aria-label="Dependency matrix of the 15 parts: every mark is below the diagonal, so there are no import cycles"><rect width="1200" height="1230" fill="#dcdbd6"/>
+<text x="234" y="249" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">core</text>
+<text transform="translate(289 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">core</text>
+<rect x="250" y="210" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="310" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="370" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="550" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="210" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="309" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">policy</text>
+<text transform="translate(349 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">policy</text>
+<rect x="250" y="270" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="309" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="310" y="270" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="370" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="550" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="270" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="369" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">ingestion</text>
+<text transform="translate(409 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">ingestion</text>
+<rect x="250" y="330" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="369" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="310" y="330" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="370" y="330" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="550" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="330" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="429" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">operations</text>
+<text transform="translate(469 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">operations</text>
+<rect x="250" y="390" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="310" y="390" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="370" y="390" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="390" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="550" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="390" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="489" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">lineage</text>
+<text transform="translate(529 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">lineage</text>
+<rect x="250" y="450" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="489" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="310" y="450" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="370" y="450" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="450" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="450" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="550" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="450" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="549" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">propagation</text>
+<text transform="translate(589 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">propagation</text>
+<rect x="250" y="510" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="549" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="310" y="510" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="549" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="370" y="510" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="510" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="460" y="549" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="490" y="510" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="549" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">4</text>
+<rect x="550" y="510" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="510" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="609" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">detection</text>
+<text transform="translate(649 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">detection</text>
+<rect x="250" y="570" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="609" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="310" y="570" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="609" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="370" y="570" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="570" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="570" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="609" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="550" y="570" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="570" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="570" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="669" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">enforcement</text>
+<text transform="translate(709 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">enforcement</text>
+<rect x="250" y="630" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="310" y="630" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="370" y="630" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="630" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="630" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="550" y="630" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="630" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="630" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="630" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="630" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="630" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="630" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="630" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="630" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="630" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="729" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">evidence</text>
+<text transform="translate(769 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">evidence</text>
+<rect x="250" y="690" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="729" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="310" y="690" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="370" y="690" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="690" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="690" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="729" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="550" y="690" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="580" y="729" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="610" y="690" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="640" y="729" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="670" y="690" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="690" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="690" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="690" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="690" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="690" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="690" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="690" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="789" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">ai</text>
+<text transform="translate(829 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">ai</text>
+<rect x="250" y="750" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="789" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="310" y="750" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="789" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="370" y="750" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="430" y="750" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="750" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="550" y="750" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="750" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="750" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="750" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="750" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="750" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="750" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="750" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="750" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="750" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">pipeline</text>
+<text transform="translate(889 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">pipeline</text>
+<rect x="250" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="310" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="370" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="400" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="430" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="460" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">4</text>
+<rect x="490" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="550" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="580" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
+<rect x="610" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="640" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="670" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="700" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="730" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="760" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="790" y="810" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="820" y="849" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="850" y="810" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="810" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="810" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="810" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="810" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">workspace</text>
+<text transform="translate(949 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">workspace</text>
+<rect x="250" y="870" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="310" y="870" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="370" y="870" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="400" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="430" y="870" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="460" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="490" y="870" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="550" y="870" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="580" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="610" y="870" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="870" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="870" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="870" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="850" y="870" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="880" y="909" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="910" y="870" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="870" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="870" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="870" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">evaluation</text>
+<text transform="translate(1009 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">evaluation</text>
+<rect x="250" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
+<rect x="310" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">4</text>
+<rect x="370" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="400" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="430" y="930" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="550" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="580" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="610" y="930" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="930" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="760" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="790" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="820" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">10</text>
+<rect x="850" y="930" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="880" y="969" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="910" y="930" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="970" y="930" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="930" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="930" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">gui</text>
+<text transform="translate(1069 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">gui</text>
+<rect x="250" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="310" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="370" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="400" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="430" y="990" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="550" y="990" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="990" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="700" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="730" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="760" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="790" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="820" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">4</text>
+<rect x="850" y="990" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="910" y="990" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="940" y="1029" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
+<rect x="970" y="990" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1030" y="990" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="1090" y="990" width="60" height="60" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="2"/>
+<text x="234" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="end">cli</text>
+<text transform="translate(1129 196) rotate(-60)" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c">cli</text>
+<rect x="250" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="280" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="310" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="340" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
+<rect x="370" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="400" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="430" y="1050" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="490" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="520" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="550" y="1050" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="610" y="1050" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="670" y="1050" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="1050" width="60" height="60" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="790" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="820" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">5</text>
+<rect x="850" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="880" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="910" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="940" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
+<rect x="970" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="1000" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
+<rect x="1030" y="1050" width="60" height="60" fill="#ff4d1c" stroke="#0c0c0c" stroke-width="2"/>
+<text x="1060" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
+<rect x="1090" y="1050" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
+<rect x="730" y="298" width="404" height="136" fill="#0c0c0c"/>
+<text x="750" y="340" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#f4f3ef" text-anchor="start">Nothing here:</text>
+<text x="750" y="378" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start">no part imports a part</text>
+<text x="750" y="408" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start">listed after it.</text>
+<text x="60" y="1156" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="600" fill="#0c0c0c" text-anchor="start" data-mx="1100">Row uses column. The number counts import statements. Black is the part itself.</text>
+<text x="60" y="1188" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="500" fill="#6b6a65" text-anchor="start">Read from the source code, not drawn from memory.</text>
+</svg>
