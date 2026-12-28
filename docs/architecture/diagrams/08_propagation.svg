@@ -24,7 +24,7 @@
 <path d="M970.0 320.0L970.0 400.0L600.0 400.0" fill="none" stroke="#ff4d1c" stroke-width="10" stroke-linejoin="miter"/>
 <rect x="300" y="470" width="600" height="330" fill="#c9c8c2" stroke="#0c0c0c" stroke-width="8"/>
 <text x="324" y="516" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" fill="#0c0c0c" text-anchor="start">Joined table</text>
-<text x="876" y="516" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="700" fill="#0c0c0c" text-anchor="end">the strictest mix</text>
+<text x="876" y="516" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="700" fill="#0c0c0c" text-anchor="end">combined policy</text>
 <rect x="324" y="536" width="262" height="38" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="3"/>
 <text x="338" y="562" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#0c0c0c" text-anchor="start" data-mx="240">research</text>
 <rect x="324" y="582" width="262" height="38" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="3" stroke-dasharray="6 6"/>
@@ -41,14 +41,14 @@
 <text x="628" y="654" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#f4f3ef" text-anchor="start" data-mx="240">column: email</text>
 <rect x="614" y="674" width="262" height="38" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3"/>
 <text x="628" y="700" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#f4f3ef" text-anchor="start" data-mx="240">column: phone</text>
-<text x="324" y="772" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start">Allowed: only if both</text>
-<text x="614" y="772" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start">Limits: from either one</text>
-<text x="40" y="560" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="start">Unknown parent?</text>
-<text x="40" y="592" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">The child is unknown,</text>
-<text x="40" y="618" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">and cannot PASS.</text>
-<text x="930" y="560" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="start">Never looser.</text>
-<text x="930" y="592" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">The mix can only</text>
-<text x="930" y="618" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">get stricter on the</text>
-<text x="930" y="644" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">way down.</text>
+<text x="324" y="772" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start">Allowed: intersection</text>
+<text x="614" y="772" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="800" fill="#0c0c0c" text-anchor="start">Restrictions: union</text>
+<text x="40" y="560" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="start">Unknown parent</text>
+<text x="40" y="592" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">The derived asset is</text>
+<text x="40" y="618" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">unknown: no PASS.</text>
+<text x="930" y="560" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="start">Monotonic</text>
+<text x="930" y="592" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">Restrictions are kept</text>
+<text x="930" y="618" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">or added, never</text>
+<text x="930" y="644" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">removed.</text>
 <text x="40" y="860" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="1120">Illustrative example. White: allowed. Orange: forbidden. Black: restricted column. Crossed: approved by only one parent.</text>
 </svg>

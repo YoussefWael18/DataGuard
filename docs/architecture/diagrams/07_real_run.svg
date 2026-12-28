@@ -40,116 +40,116 @@
 <rect x="27" y="418" width="12" height="100" fill="#ff4d1c"/>
 <text x="50" y="452" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">customer support</text>
 <text x="50" y="475" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">data</text>
-<text x="50" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="50" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="262" y="420" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="259" y="418" width="12" height="100" fill="#ff4d1c"/>
 <text x="282" y="452" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">cleaned customer</text>
 <text x="282" y="475" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">support data</text>
-<text x="282" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="282" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="494" y="100" width="206" height="96" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="491" y="98" width="12" height="100" fill="#ff4d1c"/>
 <text x="514" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">satisfaction</text>
 <text x="514" y="155" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">features</text>
-<text x="514" y="184" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">seen</text>
+<text x="514" y="184" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">observed</text>
 <rect x="726" y="100" width="206" height="96" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="723" y="98" width="12" height="100" fill="#ff4d1c"/>
 <text x="746" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">satisfaction by</text>
 <text x="746" y="155" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">category</text>
-<text x="746" y="184" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">seen</text>
+<text x="746" y="184" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">observed</text>
 <rect x="958" y="100" width="206" height="96" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4" stroke-dasharray="9 7"/>
 <rect x="955" y="98" width="12" height="100" fill="#ff4d1c"/>
 <text x="978" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">service quality</text>
 <text x="978" y="155" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">dashboard</text>
-<text x="978" y="184" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">only declared</text>
+<text x="978" y="184" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">declared</text>
 <rect x="494" y="260" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="491" y="258" width="12" height="100" fill="#ff4d1c"/>
 <text x="514" y="292" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">happiness</text>
 <text x="514" y="315" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">features</text>
-<text x="514" y="344" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="514" y="344" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="726" y="260" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="723" y="258" width="12" height="100" fill="#ff4d1c"/>
 <text x="746" y="292" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">monthly</text>
 <text x="746" y="315" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">happiness score</text>
-<text x="746" y="344" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="746" y="344" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="958" y="260" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4" stroke-dasharray="9 7"/>
 <rect x="955" y="258" width="12" height="100" fill="#ff4d1c"/>
 <text x="978" y="292" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">support quality</text>
 <text x="978" y="315" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">review</text>
-<text x="978" y="344" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">only declared</text>
+<text x="978" y="344" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">declared</text>
 <rect x="494" y="420" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="491" y="418" width="12" height="100" fill="#ff4d1c"/>
 <text x="514" y="452" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">audience</text>
 <text x="514" y="475" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">features</text>
-<text x="514" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="514" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="726" y="420" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="723" y="418" width="12" height="100" fill="#ff4d1c"/>
 <text x="746" y="452" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">ad campaign</text>
 <text x="746" y="475" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">audience</text>
-<text x="746" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="746" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="958" y="420" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4" stroke-dasharray="9 7"/>
 <rect x="955" y="418" width="12" height="100" fill="#ff4d1c"/>
 <text x="978" y="452" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">promotional</text>
 <text x="978" y="475" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">offers export</text>
-<text x="978" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">only declared</text>
+<text x="978" y="504" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">declared</text>
 <rect x="494" y="580" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="491" y="578" width="12" height="100" fill="#ff4d1c"/>
 <text x="514" y="612" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">partner features</text>
-<text x="514" y="664" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="514" y="664" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="726" y="580" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="723" y="578" width="12" height="100" fill="#ff4d1c"/>
 <text x="746" y="612" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">partner customer</text>
 <text x="746" y="635" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">profiles</text>
-<text x="746" y="664" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">seen</text>
+<text x="746" y="664" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">observed</text>
 <rect x="958" y="580" width="206" height="96" fill="#1b1b1b" stroke="#f4f3ef" stroke-width="4" stroke-dasharray="9 7"/>
 <rect x="955" y="578" width="12" height="100" fill="#ff4d1c"/>
 <text x="978" y="612" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f3ef" text-anchor="start" data-mx="180">partner delivery</text>
-<text x="978" y="664" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">only declared</text>
+<text x="978" y="664" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#aeada8" text-anchor="start">declared</text>
 <rect x="494" y="740" width="206" height="96" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
 <rect x="491" y="738" width="12" height="100" fill="#ff4d1c"/>
 <text x="514" y="772" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">ad features</text>
-<text x="514" y="824" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">seen</text>
+<text x="514" y="824" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">observed</text>
 <rect x="726" y="740" width="206" height="96" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
 <rect x="723" y="738" width="12" height="100" fill="#ff4d1c"/>
 <text x="746" y="772" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">ad click model</text>
-<text x="746" y="824" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">seen</text>
+<text x="746" y="824" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">observed</text>
 <rect x="958" y="740" width="206" height="96" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4" stroke-dasharray="9 7"/>
 <rect x="955" y="738" width="12" height="100" fill="#ff4d1c"/>
 <text x="978" y="772" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">advertising</text>
 <text x="978" y="795" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="180">dashboard</text>
-<text x="978" y="824" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">only declared</text>
+<text x="978" y="824" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="start">declared</text>
 <text x="494" y="228" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="start">PASS</text>
-<text x="556" y="228" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules, then</text>
+<text x="556" y="228" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules; final:</text>
 <rect x="680" y="204" width="92" height="34" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="4"/>
 <text x="726.0" y="229.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#0c0c0c" text-anchor="middle">PASS</text>
 <text x="494" y="388" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="start">WARN</text>
-<text x="556" y="388" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules, then</text>
+<text x="556" y="388" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules; final:</text>
 <defs><pattern id="ht680364" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
 <rect x="680" y="364" width="92" height="34" fill="url(#ht680364)" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="695" y="368" width="62" height="26" fill="#0c0c0c"/>
 <text x="726.0" y="389.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
 <text x="494" y="548" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="start">PASS</text>
-<text x="556" y="548" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules, then</text>
+<text x="556" y="548" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules; final:</text>
 <defs><pattern id="ht680524" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
 <rect x="680" y="524" width="92" height="34" fill="url(#ht680524)" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="695" y="528" width="62" height="26" fill="#0c0c0c"/>
 <text x="726.0" y="549.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
-<text x="784" y="548" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="800" fill="#ff4d1c" text-anchor="start">raised by the AI</text>
+<text x="784" y="548" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="800" fill="#ff4d1c" text-anchor="start">raised by the AI review</text>
 <text x="494" y="708" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="start">WARN</text>
-<text x="556" y="708" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules, then</text>
+<text x="556" y="708" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules; final:</text>
 <defs><pattern id="ht680684" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
 <rect x="680" y="684" width="92" height="34" fill="url(#ht680684)" stroke="#f4f3ef" stroke-width="4"/>
 <rect x="695" y="688" width="62" height="26" fill="#0c0c0c"/>
 <text x="726.0" y="709.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
 <text x="494" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#f4f3ef" text-anchor="start">FAIL</text>
-<text x="556" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules, then</text>
+<text x="556" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#aeada8" text-anchor="start">by rules; final:</text>
 <rect x="680" y="844" width="92" height="34" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
 <text x="726.0" y="869.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="900" fill="#0c0c0c" text-anchor="middle">FAIL</text>
 <path d="M30.0 935.0L100.0 935.0" fill="none" stroke="#f4f3ef" stroke-width="4" stroke-linejoin="miter"/>
-<text x="116" y="942" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start">seen while running</text>
+<text x="116" y="942" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start">observed at run time</text>
 <path d="M380.0 935.0L450.0 935.0" fill="none" stroke="#aeada8" stroke-width="4" stroke-linejoin="miter" stroke-dasharray="9 7"/>
-<text x="466" y="942" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start">only declared</text>
+<text x="466" y="942" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start">declared</text>
 <rect x="680" y="922" width="12" height="26" fill="#ff4d1c"/>
-<text x="706" y="942" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start">carries the limits of the source</text>
-<text x="30" y="996" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="1140">Run ai-demo, 1,000 synthetic rows, 24 recorded events. The orange bar is on every box:</text>
-<text x="30" y="1024" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start">the limits written once on the first dataset reached all 16 assets made from it.</text>
+<text x="706" y="942" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start">inherits the source restrictions</text>
+<text x="30" y="996" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start" data-mx="1140">Run ai-demo: 1,000 synthetic rows, 24 recorded events. The restrictions defined on the source</text>
+<text x="30" y="1024" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start">dataset reached all 16 derived assets, as the orange bars show.</text>
 </svg>

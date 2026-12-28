@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1120" width="1200" height="1120" role="img" aria-label="Anatomy of an evidence file and its three uses"><rect width="1200" height="1120" fill="#dcdbd6"/>
 <rect x="40" y="70" width="600" height="1010" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="8"/>
-<rect x="40" y="34" width="278.32000000000005" height="38" fill="#0c0c0c"/>
-<text x="179.16000000000003" y="60" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="900" fill="#f4f3ef" text-anchor="middle" data-mx="270.32000000000005">ONE EVIDENCE FILE</text>
+<rect x="40" y="34" width="218.48000000000002" height="38" fill="#0c0c0c"/>
+<text x="149.24" y="60" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="900" fill="#f4f3ef" text-anchor="middle" data-mx="210.48000000000002">EVIDENCE FILE</text>
 <rect x="70" y="100" width="540" height="640" fill="none" stroke="#ff4d1c" stroke-width="8"/>
 <rect x="90" y="122" width="500" height="54" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="3"/>
 <text x="106" y="157" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="start">Dataset</text>
 <text x="578" y="157" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">hash and shape, never rows</text>
 <rect x="90" y="184" width="500" height="54" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="3"/>
 <text x="106" y="219" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="start">Manifest and policy</text>
-<text x="578" y="219" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">as they were that day</text>
+<text x="578" y="219" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">at the time of the run</text>
 <rect x="90" y="246" width="500" height="54" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="3"/>
 <text x="106" y="281" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="start">Effective policy</text>
-<text x="578" y="281" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">after all wordings are merged</text>
+<text x="578" y="281" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">after merging all wordings</text>
 <rect x="90" y="308" width="500" height="54" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="3"/>
 <text x="106" y="343" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="start">Operation</text>
-<text x="578" y="343" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">and its stated purpose</text>
+<text x="578" y="343" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">with declared purpose</text>
 <rect x="90" y="370" width="500" height="54" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="3"/>
 <text x="106" y="405" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="start">Lineage</text>
-<text x="578" y="405" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">seen or only declared</text>
+<text x="578" y="405" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">observed or declared</text>
 <rect x="90" y="432" width="500" height="54" fill="#dcdbd6" stroke="#0c0c0c" stroke-width="3"/>
 <text x="106" y="467" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="start">Observations</text>
 <text x="578" y="467" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#0c0c0c" text-anchor="end" data-mx="300">each with its own hash</text>
@@ -28,48 +28,48 @@
 <text x="106" y="591" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="start">Rule result</text>
 <text x="578" y="591" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="18" font-weight="500" fill="#f4f3ef" text-anchor="end" data-mx="300">decision, rules, reason</text>
 <rect x="90" y="632" width="500" height="88" fill="#ff4d1c"/>
-<text x="110" y="668" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="start">SHA-256 over everything above</text>
+<text x="110" y="668" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="start">SHA-256 over all fields above</text>
 <text x="110" y="700" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="19" font-weight="600" fill="#0c0c0c" text-anchor="start">The first 12 characters are the evidence ID</text>
 <rect x="70" y="770" width="540" height="190" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4" stroke-dasharray="4 8"/>
 <text x="92" y="808" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#0c0c0c" text-anchor="start">AI review</text>
-<text x="92" y="840" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">Models, answers, final decision.</text>
-<text x="92" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">It has its own hash, outside the seal:</text>
-<text x="92" y="896" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">the rule decision can be replayed on a</text>
-<text x="92" y="924" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">machine that has no AI models.</text>
-<text x="70" y="1006" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#0c0c0c" text-anchor="start">Not signed. A hash shows that something</text>
-<text x="70" y="1034" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#0c0c0c" text-anchor="start">changed. It does not show who wrote it.</text>
+<text x="92" y="840" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">Models, results, final decision.</text>
+<text x="92" y="868" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">Stored under a separate hash, so that</text>
+<text x="92" y="896" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">the rule decision can be replayed</text>
+<text x="92" y="924" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start">without the AI models.</text>
+<text x="70" y="1006" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#0c0c0c" text-anchor="start">Not signed: the hash shows modification</text>
+<text x="70" y="1034" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="700" fill="#0c0c0c" text-anchor="start">but not authorship.</text>
 <path d="M730 190L700.0 172.0L700.0 208.0Z" fill="#ff4d1c"/>
 <path d="M640.0 190.0L706.0 190.0" fill="none" stroke="#ff4d1c" stroke-width="10" stroke-linejoin="miter"/>
 <rect x="730" y="100" width="430" height="180" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="730" y="100" width="54" height="46" fill="#ff4d1c"/>
 <text x="757" y="133" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
 <text x="796" y="134" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="352">Replay</text>
-<text x="750" y="172" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">Run the rules again on the</text>
-<text x="750" y="200" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">stored inputs. Same answer?</text>
+<text x="750" y="172" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">Re-evaluate the rules on the</text>
+<text x="750" y="200" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">stored inputs and compare.</text>
 <text x="750" y="262" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="400">replay_evidence()</text>
 <path d="M730 430L700.0 412.0L700.0 448.0Z" fill="#ff4d1c"/>
 <path d="M640.0 430.0L706.0 430.0" fill="none" stroke="#ff4d1c" stroke-width="10" stroke-linejoin="miter"/>
 <rect x="730" y="340" width="430" height="180" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="730" y="340" width="54" height="46" fill="#ff4d1c"/>
 <text x="757" y="373" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
-<text x="796" y="374" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="352">Compare with today</text>
-<text x="750" y="412" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">Has the policy, the lineage or</text>
-<text x="750" y="440" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">the operation changed since?</text>
+<text x="796" y="374" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="352">Validity check</text>
+<text x="750" y="412" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">Detect later changes in policy,</text>
+<text x="750" y="440" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="400">lineage or operation.</text>
 <text x="750" y="502" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="400">validate_replay()</text>
 <path d="M730 670L700.0 652.0L700.0 688.0Z" fill="#ff4d1c"/>
 <path d="M640.0 670.0L706.0 670.0" fill="none" stroke="#ff4d1c" stroke-width="10" stroke-linejoin="miter"/>
 <rect x="730" y="580" width="430" height="180" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="730" y="580" width="54" height="46" fill="#ff4d1c"/>
 <text x="757" y="613" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
-<text x="796" y="614" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#dcdbd6" text-anchor="start" data-mx="352">What if</text>
-<text x="750" y="652" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="400">Change the policy as a draft.</text>
-<text x="750" y="680" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="400">Which old answers would change?</text>
+<text x="796" y="614" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#dcdbd6" text-anchor="start" data-mx="352">Policy what-if</text>
+<text x="750" y="652" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="400">Evaluate stored decisions</text>
+<text x="750" y="680" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="400">under a draft policy.</text>
 <text x="750" y="742" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="400">policy_lab.what_if()</text>
 <rect x="730" y="830" width="430" height="250" fill="#0c0c0c"/>
 <text x="752" y="872" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="900" fill="#f4f3ef" text-anchor="start">Example</text>
-<text x="752" y="906" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="396">Forbid “support analytics” in</text>
-<text x="752" y="934" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="396">the policy lab. The operation</text>
-<text x="752" y="962" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="396">campaign_audience moves from</text>
+<text x="752" y="906" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="396">Forbidding “support analytics”</text>
+<text x="752" y="934" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="396">in the policy lab changes</text>
+<text x="752" y="962" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#f4f3ef" text-anchor="start" data-mx="396">campaign_audience from</text>
 <rect x="752" y="996" width="120" height="50" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <text x="812.0" y="1029.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">PASS</text>
 <path d="M944 1021L919.2 1006.1L919.2 1035.9Z" fill="#ff4d1c"/>

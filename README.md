@@ -64,7 +64,7 @@ dashboard/           the previous Streamlit interface
 | Document | Content |
 |---|---|
 | [docs/RESEARCH.md](docs/RESEARCH.md) | Methodology, related work, research gap, contribution, results, limits |
-| [docs/architecture/DataGuard_Architecture.docx](docs/architecture/DataGuard_Architecture.docx) | Architecture in Word, with 13 diagrams and a five-minute explanation |
+| [docs/architecture/DataGuard_Architecture.docx](docs/architecture/DataGuard_Architecture.docx) | Architecture documentation (Word), with 13 diagrams |
 | [docs/presentation/DataGuard_slides.pdf](docs/presentation/DataGuard_slides.pdf) | The slides, 12 pages, one idea and one picture each |
 | [docs/presentation/DataGuard_slides_detailed.pdf](docs/presentation/DataGuard_slides_detailed.pdf) | The longer version, 23 pages, for questions. Its screenshots show the interface before it was simplified |
 | [docs/AI_LAYER.md](docs/AI_LAYER.md) | What the AI does, what it may not do, models, measurements |

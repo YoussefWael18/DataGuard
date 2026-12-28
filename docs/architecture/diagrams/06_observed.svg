@@ -2,21 +2,21 @@
 <rect x="40" y="60" width="340" height="150" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="40" y="60" width="54" height="46" fill="#ff4d1c"/>
 <text x="67" y="93" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
-<text x="106" y="94" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="262">The step runs</text>
-<text x="60" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">behind a boundary that</text>
-<text x="60" y="160" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">writes START and an end</text>
+<text x="106" y="94" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="262">Execution</text>
+<text x="60" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">inside a boundary that</text>
+<text x="60" y="160" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">emits start and end events</text>
 <text x="60" y="192" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="310">recorder.py</text>
 <rect x="430" y="60" width="340" height="150" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="430" y="60" width="54" height="46" fill="#ff4d1c"/>
 <text x="457" y="93" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">2</text>
-<text x="496" y="94" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="262">Columns are noted</text>
-<text x="450" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">Each read goes through</text>
+<text x="496" y="94" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="262">Column tracking</text>
+<text x="450" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">Each read passes through</text>
 <text x="450" y="160" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">a tracked view</text>
 <text x="450" y="192" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="310">tracked_frame.py</text>
 <rect x="820" y="60" width="340" height="150" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="820" y="60" width="54" height="46" fill="#ff4d1c"/>
 <text x="847" y="93" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#0c0c0c" text-anchor="middle">3</text>
-<text x="886" y="94" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="262">Events are matched</text>
+<text x="886" y="94" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="262">Event matching</text>
 <text x="840" y="132" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">to the operation,</text>
 <text x="840" y="160" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="310">strongest key first</text>
 <text x="840" y="192" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="500" fill="#6b6a65" text-anchor="start" data-mx="310">correlation.py</text>
@@ -26,7 +26,7 @@
 <path d="M770.0 135.0L800.2 135.0" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
 <path d="M990 268L975.1 243.2L1004.9 243.2Z" fill="#ff4d1c"/>
 <path d="M990.0 210.0L990.0 248.2" fill="none" stroke="#ff4d1c" stroke-width="8" stroke-linejoin="miter"/>
-<text x="300" y="262" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">Match by</text>
+<text x="300" y="262" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">Matching key</text>
 <text x="690" y="262" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">Confidence</text>
 <rect x="260" y="280" width="900" height="64" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="260" y="280" width="54" height="64" fill="#0c0c0c"/>
@@ -57,11 +57,11 @@
 <rect x="860" y="514" width="300" height="64" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <text x="1010" y="555" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="800" fill="#0c0c0c" text-anchor="middle">ambiguous</text>
 <text x="40" y="310" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">First match</text>
-<text x="40" y="338" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">wins. More</text>
-<text x="40" y="366" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">than one</text>
-<text x="40" y="394" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">candidate:</text>
+<text x="40" y="338" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">applies. With</text>
+<text x="40" y="366" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">several</text>
+<text x="40" y="394" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">candidates:</text>
 <text x="40" y="422" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">ambiguous,</text>
-<text x="40" y="450" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">never a guess.</text>
+<text x="40" y="450" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="22" font-weight="800" fill="#0c0c0c" text-anchor="start">no selection.</text>
 <path d="M300 690L289.8 673.0L310.2 673.0Z" fill="#0c0c0c"/>
 <path d="M990.0 592.0L990.0 640.0L300.0 640.0L300.0 676.4" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="miter"/>
 <path d="M990 690L979.8 673.0L1000.2 673.0Z" fill="#0c0c0c"/>
@@ -69,19 +69,19 @@
 <rect x="40" y="690" width="540" height="200" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="4"/>
 <text x="60" y="728" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#dcdbd6" text-anchor="start" data-mx="508">Observed</text>
 <text x="60" y="756" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="510">The boundary completed and exactly one</text>
-<text x="60" y="784" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="510">strong match was found.</text>
-<text x="60" y="812" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="510">Every parent must be observed too.</text>
+<text x="60" y="784" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="510">strong match exists.</text>
+<text x="60" y="812" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#dcdbd6" text-anchor="start" data-mx="510">All parents must also be observed.</text>
 <rect x="440" y="834" width="124" height="44" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <text x="502.0" y="864.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">PASS</text>
 <text x="60" y="864" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#f4f3ef" text-anchor="start">With an approved purpose:</text>
 <rect x="620" y="690" width="540" height="200" fill="#f4f3ef" stroke="#0c0c0c" stroke-width="4"/>
 <text x="640" y="728" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="25" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="508">Declared, missing or ambiguous</text>
-<text x="640" y="756" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="510">Someone wrote it down, or the match</text>
-<text x="640" y="784" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="510">was weak. It may be true. We did not see it.</text>
+<text x="640" y="756" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="510">The link was only stated in metadata, or</text>
+<text x="640" y="784" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#0c0c0c" text-anchor="start" data-mx="510">the match was insufficient. Not verified.</text>
 <defs><pattern id="ht1020834" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#0c0c0c"/><rect width="4" height="10" fill="#f4f3ef"/></pattern></defs>
 <rect x="1020" y="834" width="124" height="44" fill="url(#ht1020834)" stroke="#0c0c0c" stroke-width="4"/>
 <rect x="1035" y="838" width="94" height="36" fill="#0c0c0c"/>
 <text x="1082.0" y="864.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
 <text x="640" y="864" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="600" fill="#0c0c0c" text-anchor="start">Even with an approved purpose:</text>
-<text x="40" y="944" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="1120">This is the main rule of the system: not having seen something is never a yes.</text>
+<text x="40" y="944" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="800" fill="#0c0c0c" text-anchor="start" data-mx="1120">Core principle: lineage that was not observed cannot lead to an approval.</text>
 </svg>

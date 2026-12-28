@@ -7,66 +7,66 @@
 <text x="980.0" y="70.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#f4f3ef" text-anchor="middle">WARN</text>
 <rect x="1048" y="40" width="112" height="44" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="4"/>
 <text x="1104.0" y="70.0" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c" text-anchor="middle">FAIL</text>
-<text x="40" y="72" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#f4f3ef" text-anchor="start">The check found that…</text>
+<text x="40" y="72" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="26" font-weight="900" fill="#f4f3ef" text-anchor="start">Condition</text>
 <rect x="40" y="108" width="44" height="312" fill="#ff4d1c"/>
-<text transform="translate(70 264) rotate(-90)" text-anchor="middle" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c">THE PURPOSE</text>
+<text transform="translate(70 264) rotate(-90)" text-anchor="middle" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c">PURPOSE</text>
 <rect x="84" y="108" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="155" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">is approved by every source</text>
+<text x="106" y="155" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Purpose approved by every source</text>
 <text x="772" y="155" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R2</text>
 <rect x="836" y="127" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="84" y="186" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="233" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">is missing, or nobody knows this wording</text>
+<text x="106" y="233" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Purpose missing or wording unknown</text>
 <text x="772" y="233" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R3</text>
 <rect x="960" y="205" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="84" y="264" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="311" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">is forbidden by any source</text>
+<text x="106" y="311" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Purpose forbidden by any source</text>
 <text x="772" y="311" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R1, R1P</text>
 <rect x="1084" y="283" width="40" height="40" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="5"/>
 <rect x="84" y="342" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="389" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">contains a forbidden keyword</text>
+<text x="106" y="389" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Purpose contains a forbidden keyword</text>
 <text x="772" y="389" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R1B</text>
 <rect x="1084" y="361" width="40" height="40" fill="#ff4d1c" stroke="#ff4d1c" stroke-width="5"/>
 <rect x="40" y="436" width="44" height="312" fill="#ff4d1c"/>
-<text transform="translate(70 592) rotate(-90)" text-anchor="middle" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c">THE COLUMNS</text>
+<text transform="translate(70 592) rotate(-90)" text-anchor="middle" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c">COLUMNS</text>
 <rect x="84" y="436" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="483" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">a restricted column is used</text>
+<text x="106" y="483" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Restricted column used</text>
 <text x="772" y="483" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R4</text>
 <rect x="960" y="455" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="1084" y="455" width="40" height="40" fill="none" stroke="#ff4d1c" stroke-width="5" stroke-dasharray="7 5"/>
 <rect x="84" y="514" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="561" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">a named column does not exist</text>
+<text x="106" y="561" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Named column does not exist</text>
 <text x="772" y="561" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R5</text>
 <rect x="960" y="533" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="84" y="592" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="639" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">a column was read but not declared</text>
+<text x="106" y="639" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Column read but not declared</text>
 <text x="772" y="639" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R12</text>
 <rect x="960" y="611" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="1084" y="611" width="40" height="40" fill="none" stroke="#ff4d1c" stroke-width="5" stroke-dasharray="7 5"/>
 <rect x="84" y="670" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="717" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">the whole table was read at once</text>
+<text x="106" y="717" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Whole table read at once</text>
 <text x="772" y="717" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R13</text>
 <rect x="960" y="689" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="40" y="764" width="44" height="312" fill="#ff4d1c"/>
-<text transform="translate(70 920) rotate(-90)" text-anchor="middle" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c">THE LINEAGE</text>
+<text transform="translate(70 920) rotate(-90)" text-anchor="middle" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="900" fill="#0c0c0c">LINEAGE</text>
 <rect x="84" y="764" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="811" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">the path to a source is missing</text>
+<text x="106" y="811" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Path to a source missing</text>
 <text x="772" y="811" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R6</text>
 <rect x="960" y="783" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="84" y="842" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="889" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">a step was declared, not observed</text>
+<text x="106" y="889" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Step declared but not observed</text>
 <text x="772" y="889" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R10</text>
 <rect x="960" y="861" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="84" y="920" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="967" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">the step failed or did not finish</text>
+<text x="106" y="967" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Step failed or did not finish</text>
 <text x="772" y="967" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R11</text>
 <rect x="960" y="939" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <rect x="84" y="998" width="1076" height="78" fill="#1b1b1b" stroke="#5b5a56" stroke-width="2"/>
-<text x="106" y="1045" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">the match is ambiguous, or the type unknown</text>
+<text x="106" y="1045" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start" data-mx="560">Match ambiguous or operation type unknown</text>
 <text x="772" y="1045" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="500" fill="#aeada8" text-anchor="end">R9</text>
 <rect x="960" y="1017" width="40" height="40" fill="#f4f3ef" stroke="#f4f3ef" stroke-width="5"/>
 <path d="M980 1146L962.0 1116.0L998.0 1116.0Z" fill="#ff4d1c"/>
 <path d="M980.0 1092.0L980.0 1122.0" fill="none" stroke="#ff4d1c" stroke-width="10" stroke-linejoin="miter"/>
 <rect x="40" y="1150" width="1120" height="72" fill="#f4f3ef"/>
-<text x="600" y="1197" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="32" font-weight="900" fill="#0c0c0c" text-anchor="middle">All checks run. The strictest mark wins.</text>
-<text x="40" y="1260" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start">Dashed: FAIL instead of WARN when the policy says so for restricted columns.</text>
+<text x="600" y="1197" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="32" font-weight="900" fill="#0c0c0c" text-anchor="middle">All rules are evaluated. The strictest result applies.</text>
+<text x="40" y="1260" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="20" font-weight="500" fill="#aeada8" text-anchor="start">Dashed: FAIL replaces WARN where the policy specifies it for a restricted column.</text>
 </svg>

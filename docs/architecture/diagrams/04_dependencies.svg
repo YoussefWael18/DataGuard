@@ -313,9 +313,9 @@
 <text x="1060" y="1089" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0c0c0c" text-anchor="middle">1</text>
 <rect x="1090" y="1050" width="60" height="60" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="2"/>
 <rect x="730" y="298" width="404" height="136" fill="#0c0c0c"/>
-<text x="750" y="340" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#f4f3ef" text-anchor="start">Nothing here:</text>
-<text x="750" y="378" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start">no part imports a part</text>
-<text x="750" y="408" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start">listed after it.</text>
-<text x="60" y="1156" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="600" fill="#0c0c0c" text-anchor="start" data-mx="1100">Row uses column. The number counts import statements. Black is the part itself.</text>
-<text x="60" y="1188" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="500" fill="#6b6a65" text-anchor="start">Read from the source code, not drawn from memory.</text>
+<text x="750" y="340" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#f4f3ef" text-anchor="start">No cyclic imports:</text>
+<text x="750" y="378" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start">no component imports one</text>
+<text x="750" y="408" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="24" font-weight="600" fill="#f4f3ef" text-anchor="start">that is listed after it.</text>
+<text x="60" y="1156" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="600" fill="#0c0c0c" text-anchor="start" data-mx="1100">A row imports the marked columns. Numbers count import statements. Black: the component itself.</text>
+<text x="60" y="1188" font-family="Archivo, 'Arial Black', Arial, sans-serif" font-size="21" font-weight="500" fill="#6b6a65" text-anchor="start">Generated from the import statements of the source code.</text>
 </svg>
