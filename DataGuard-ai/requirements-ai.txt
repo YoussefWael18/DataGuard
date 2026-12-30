@@ -1,0 +1,2 @@
+wordllama==0.4.0.post1   # optional: advisory model (MIT wheel; weights bundled in the wheel; see docs/AI_FEATURE.md)
+tokenizers==0.22.2          # pinned: newer tokenizers (1.x) breaks wordllama 0.4.0.post1

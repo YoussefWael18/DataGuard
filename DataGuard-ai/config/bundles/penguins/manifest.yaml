@@ -1,0 +1,14 @@
+# Dataset manifest for the Palmer Penguins bundle.
+# Source: palmerpenguins (CRAN and PyPI), data licence CC0. See data/penguins/PROVENANCE.md.
+dataset_id: palmer_penguins
+version: "1.0"
+source: "Palmer Station LTER (K. Gorman), via the palmerpenguins package; CC0"
+owner: "dataset maintainer of this prototype bundle (not the data's authors)"
+approved_purpose: body-size and morphometric analysis of Pygoscelis penguins
+allowed_uses:
+  - ecological research
+  - body-size analysis
+  - morphometric reporting
+forbidden_uses:
+  - advertising targeting
+sensitive_fields: []

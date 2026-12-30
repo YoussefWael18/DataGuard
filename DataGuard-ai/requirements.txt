@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.26
+networkx>=3.0
+pyyaml>=6.0
+matplotlib>=3.7
+streamlit>=1.30
+scipy>=1.10
+pyarrow>=12.0   # optional in principle; needed only for Parquet input
+pytest>=7.0

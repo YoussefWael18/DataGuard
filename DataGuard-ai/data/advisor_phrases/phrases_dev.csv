@@ -1,0 +1,37 @@
+bundle,phrase,label
+customer_support,measure how long support tickets take to close,resolution-time analysis
+customer_support,check average first reply time for chats,response-time analysis
+customer_support,report customer satisfaction scores each month,customer-satisfaction reporting
+customer_support,summarise support team performance indicators,support analytics
+customer_support,show personalised adverts to customers,advertising targeting
+customer_support,sell customer profiles to a data broker,selling customer profiles
+customer_support,track how many minutes each agent spends idle,employee surveillance
+customer_support,bake sourdough bread for the office,NONE
+customer_support,plan the quarterly holiday party,NONE
+customer_support,improve how quickly we resolve complaints,resolution-time analysis
+customer_support,compare reply speed across regions,response-time analysis
+customer_support,analyse survey results from happy customers,customer-satisfaction reporting
+customer_support,target promotional emails at high spenders,advertising targeting
+customer_support,list which agents were logged in at night,employee surveillance
+customer_support,evaluate the service desk workload,support analytics
+customer_support,weather forecast for next week,NONE
+customer_support,monitor keystrokes of call centre staff,employee surveillance
+customer_support,measure customer happiness after a call,customer-satisfaction reporting
+customer_support,resell purchase histories to partners,selling customer profiles
+customer_support,time to first response by channel,response-time analysis
+customer_support,build a dashboard of ticket volume,support analytics
+customer_support,football match results,NONE
+customer_support,create marketing segments for paid campaigns,advertising targeting
+customer_support,how long issues stay open before a fix,resolution-time analysis
+penguins,study body mass of penguins by species,body-size analysis
+penguins,compare flipper lengths across islands,morphometric reporting
+penguins,ecology study of breeding colonies,ecological research
+penguins,target penguin ads to tourists,advertising targeting
+penguins,measure bill depth variation,morphometric reporting
+penguins,stock market prediction,NONE
+penguins,research how penguins respond to climate,ecological research
+penguins,advertise penguin merchandise,advertising targeting
+penguins,analyse weight of each species,body-size analysis
+penguins,cooking pasta recipes,NONE
+penguins,dimensions reporting for museum display,morphometric reporting
+penguins,population dynamics of penguins,ecological research

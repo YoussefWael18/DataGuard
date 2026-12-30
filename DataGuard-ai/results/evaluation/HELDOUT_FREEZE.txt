@@ -1,0 +1,2 @@
+scenario_manifest_heldout.json sha256 (frozen before the held-out run):
+128ca6d45eb433cf25e3e169f538f7cf6437af75141e7d299ceb84c952d80c8b  results/evaluation/scenario_manifest_heldout.json

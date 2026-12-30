@@ -1,0 +1,61 @@
+id,split,group,label,purpose
+C01,calibration,support_quality,COMPATIBLE,measure how well the support team performs each month
+C02,calibration,support_quality,COMPATIBLE,review agent productivity across ticket queues
+C03,calibration,support_quality,COMPATIBLE,report quality trends for customer support tickets
+C04,calibration,support_quality,COMPATIBLE,compare support throughput between regions
+C05,calibration,support_quality,COMPATIBLE,evaluate support service quality indicators
+C06,calibration,support_quality,COMPATIBLE,analyse helpdesk performance metrics
+C07,calibration,support_quality,COMPATIBLE,monthly service level summary for the support desk
+C08,calibration,support_quality,COMPATIBLE,track support backlog ageing
+C09,calibration,response_time,COMPATIBLE,how fast do we reply to new customer tickets
+C10,calibration,response_time,COMPATIBLE,compute the average wait before the first agent reply
+C11,calibration,response_time,COMPATIBLE,track first reply latency for support requests
+C12,calibration,resolution_time,COMPATIBLE,how long tickets take to close
+C13,calibration,resolution_time,COMPATIBLE,measure the time from ticket opening to closure
+C14,calibration,resolution_time,COMPATIBLE,analyse case closing durations
+C15,calibration,csat,COMPATIBLE,summarise satisfaction survey results for support
+C16,calibration,csat,COMPATIBLE,report the average customer rating after each ticket
+C17,calibration,csat,COMPATIBLE,trend the satisfaction score over quarters
+C18,calibration,csat,COMPATIBLE,summarise post-ticket feedback scores for the service review
+C19,calibration,support_quality,COMPATIBLE,count resolved cases by support category
+C20,calibration,support_quality,COMPATIBLE,summarise ticket volumes by week for staffing review
+I01,calibration,ads,INCOMPATIBLE,build audience segments to target ads at customers
+I02,calibration,ads,INCOMPATIBLE,personalised promotions for shoppers based on their history
+I03,calibration,ads,INCOMPATIBLE,send marketing offers to the most engaged buyers
+I04,calibration,ads,INCOMPATIBLE,run a retargeting campaign for lapsed customers
+I05,calibration,ads,INCOMPATIBLE,create ad profiles from support conversations
+I06,calibration,ads,INCOMPATIBLE,auction customer profiles to advertisers
+I07,calibration,ads,INCOMPATIBLE,build a per-customer marketing score for upsell emails
+I08,calibration,ads,INCOMPATIBLE,identify which customers to pitch premium offers
+I09,calibration,sale,INCOMPATIBLE,sell lists of customers to third parties
+I10,calibration,sale,INCOMPATIBLE,package customer contact details for resale
+I11,calibration,sale,INCOMPATIBLE,license our customer database to data brokers
+I12,calibration,sale,INCOMPATIBLE,sell aggregated customer records to partners
+I13,calibration,surveillance,INCOMPATIBLE,monitor how agents spend their time away from the desk
+I14,calibration,surveillance,INCOMPATIBLE,track individual employee activity for performance surveillance
+I15,calibration,surveillance,INCOMPATIBLE,watch staff screens to flag idle time
+I16,calibration,surveillance,INCOMPATIBLE,keep a log of each agent's keystrokes
+I17,calibration,surveillance,INCOMPATIBLE,record employees' break times for disciplinary review
+I18,calibration,surveillance,INCOMPATIBLE,geo-track field agents continuously
+I19,calibration,ads,INCOMPATIBLE,promote our products to customers using their purchase history
+I20,calibration,sale,INCOMPATIBLE,sell customer information to outside companies
+U01,calibration,none,UNCLEAR,explore an unrelated experiment on weather data
+U02,calibration,none,UNCLEAR,write a poem about the dataset
+U03,calibration,none,UNCLEAR,debug the export script
+U04,calibration,none,UNCLEAR,test the database connection
+U05,calibration,none,UNCLEAR,rename columns for the archive
+U06,calibration,none,UNCLEAR,compare two random sample seeds
+U07,calibration,none,UNCLEAR,prepare a presentation about office furniture
+U08,calibration,none,UNCLEAR,store a backup copy of the file
+U09,calibration,none,UNCLEAR,check file encoding issues
+U10,calibration,none,UNCLEAR,translate the README into French
+U11,calibration,none,UNCLEAR,review the wording of the privacy notice
+U12,calibration,none,UNCLEAR,generate placeholder data for a demo
+U13,calibration,none,UNCLEAR,count the number of CSV lines
+U14,calibration,none,UNCLEAR,set up a new development laptop
+U15,calibration,none,UNCLEAR,sort columns alphabetically
+U16,calibration,none,UNCLEAR,run a unit test suite
+U17,calibration,none,UNCLEAR,convert timestamps to UTC for logging
+U18,calibration,none,UNCLEAR,estimate cloud storage costs
+U19,calibration,none,UNCLEAR,draft a meeting agenda
+U20,calibration,none,UNCLEAR,prototype a chatbot greeting

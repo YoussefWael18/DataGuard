@@ -1,0 +1,30 @@
+# The three controlled scenarios from the project brief.
+operations:
+  - operation_id: support_performance_report
+    dataset_id: customer_support_data
+    kind: report
+    operation_purpose: support analytics
+    fields_used: [response_time, resolution_time, satisfaction_score, support_category]
+    group_by: support_category
+    output_asset: support_performance_report
+    feature_asset: support_metrics_table
+    downstream_chain: [support_performance_dashboard]
+
+  - operation_id: advertising_model_training
+    dataset_id: customer_support_data
+    kind: model
+    operation_purpose: advertising targeting
+    fields_used: [age, city, email, purchase_history]
+    target: purchase_history
+    output_asset: advertising_model
+    feature_asset: customer_features
+    downstream_chain: [advertising_dashboard]
+
+  - operation_id: customer_segmentation_analysis
+    dataset_id: customer_support_data
+    kind: segmentation
+    operation_purpose: ""          # deliberately not declared
+    fields_used: [age, city, purchase_history]
+    output_asset: customer_segments
+    feature_asset: segmentation_features
+    downstream_chain: [segment_export]

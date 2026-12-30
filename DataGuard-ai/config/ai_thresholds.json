@@ -1,0 +1,58 @@
+{
+  "bundle": "customer_support",
+  "calibration_brier": 0.051607,
+  "calibration_ece": 0.060166,
+  "calibration_file": "calibration_phrases.csv",
+  "calibration_sha256": "00f40d3a4df8dd6df11adebdd6abe0c5f2ad5f207b4e773b728a1afc7daecc54",
+  "embedder": {
+    "dependencies": {
+      "numpy": "2.5.5",
+      "tokenizers": "0.22.2"
+    },
+    "files": {
+      "tokenizer": {
+        "bytes": 1842796,
+        "file": "l2_supercat_tokenizer_config.json",
+        "sha256": "93248f2a9ec36c7b35f700a033d5f36228aae48db61aee31007fa49062cdeb68"
+      },
+      "weights": {
+        "bytes": 16384096,
+        "file": "l2_supercat_256.safetensors",
+        "sha256": "64b47a2dc493cb8e85944076601189739852d7b64e0e1eedcb1937a251cd9fd5"
+      }
+    },
+    "model": "l2_supercat",
+    "package": "wordllama",
+    "package_version": "0.4.0.post1",
+    "source": "pip wheel; loaded from local files with downloads disabled",
+    "thresholds": {
+      "field_threshold": 0.6,
+      "purpose_margin": 0.2,
+      "purpose_threshold": 0.35
+    }
+  },
+  "method": "WordLlama cosine margin (allowed minus forbidden), Platt-scaled on the calibration split",
+  "model": "WordLlama l2_supercat (pretrained, local)",
+  "model_version": "ai-compat-1.0",
+  "n_calibration": 60,
+  "note": "Thresholds and Platt parameters were chosen on the calibration split only. The split is author-written and is not independent validation. See docs/AI_MODEL_AND_THRESHOLDS.md.",
+  "platt": {
+    "a": 27.57471045,
+    "b": -3.05824693
+  },
+  "schema": "ai-thresholds-1",
+  "selection": {
+    "calibration_abstention": 0.23333333333333334,
+    "calibration_false_allow": 0.0,
+    "calibration_false_deny": 0.15,
+    "calibration_macro_f1": 0.760888,
+    "constraint_met": true,
+    "far_target": 0.05,
+    "grid_size": 171,
+    "rule": "maximise calibration macro F1 subject to false allow rate <= FAR_TARGET; ties broken by lower t_high then lower t_low"
+  },
+  "thresholds": {
+    "t_high": 0.75,
+    "t_low": 0.05
+  }
+}

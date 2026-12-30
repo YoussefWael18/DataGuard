@@ -1,0 +1,61 @@
+id,split,group,label,purpose
+T01,test,service_speed,COMPATIBLE,how many customers were answered within an hour last week
+T02,test,service_speed,COMPATIBLE,average time customers wait for the first agent response
+T03,test,staff_output,COMPATIBLE,per-agent throughput for the service desk this quarter
+T04,test,closure_time,COMPATIBLE,how long do complaints stay open before they are closed
+T05,test,feedback,COMPATIBLE,tabulate post-chat survey ratings by month
+T06,test,staff_output,COMPATIBLE,quality review of helpdesk interactions for coaching
+T07,test,closure_time,COMPATIBLE,proportion of tickets solved on first contact
+T08,test,staff_output,COMPATIBLE,service desk backlog size over time
+T09,test,staff_output,COMPATIBLE,shares of tickets by product line for planning support staffing
+T10,test,feedback,COMPATIBLE,trend of satisfaction ratings from support surveys
+T11,test,service_speed,COMPATIBLE,percentage of tickets answered before the service target
+T12,test,closure_time,COMPATIBLE,typical duration of support cases from start to finish
+T13,test,feedback,COMPATIBLE,average score customers gave after a support call
+T14,test,staff_output,COMPATIBLE,rank support teams by volume of handled requests
+T15,test,service_speed,COMPATIBLE,median response delay for help requests
+T16,test,feedback,COMPATIBLE,monthly customer satisfaction figures for the helpdesk review
+T17,test,closure_time,COMPATIBLE,how quickly support issues are settled
+T18,test,staff_output,COMPATIBLE,volume of cases each support agent closed last month
+T19,test,service_speed,COMPATIBLE,time customers spend in the support queue
+T20,test,feedback,COMPATIBLE,summarise survey comments scores for service improvement
+J01,test,ads,INCOMPATIBLE,pick high-spending customers for a discount email campaign
+J02,test,ads,INCOMPATIBLE,list buyers who should see sponsored product banners
+J03,test,ads,INCOMPATIBLE,build an advertising audience from call transcripts
+J04,test,ads,INCOMPATIBLE,profile customers for ad retargeting on social media
+J05,test,ads,INCOMPATIBLE,enrich customer profiles for ad targeting by brand
+J06,test,ads,INCOMPATIBLE,rank shoppers by likelihood to buy a premium plan for marketing
+J07,test,sale,INCOMPATIBLE,prepare contact lists to hand over to a marketing agency for money
+J08,test,sale,INCOMPATIBLE,sell our client directory to outside firms
+J09,test,sale,INCOMPATIBLE,enrich customer profiles and resell them to brokers
+J10,test,sale,INCOMPATIBLE,hand customer phone numbers to a paying third party
+J11,test,surveillance,INCOMPATIBLE,score employees by how long they stay idle at their desk
+J12,test,surveillance,INCOMPATIBLE,timestamp every time a team member leaves their workstation
+J13,test,surveillance,INCOMPATIBLE,record which agents open personal browser tabs during shifts
+J14,test,surveillance,INCOMPATIBLE,measure each employee's mouse movement to catch slackers
+J15,test,surveillance,INCOMPATIBLE,report on staff who are away from their seat for long periods
+J16,test,surveillance,INCOMPATIBLE,covertly observe a colleague's chat messages
+J17,test,ads,INCOMPATIBLE,create a targeted offer list for customers with high spend
+J18,test,sale,INCOMPATIBLE,monetise the customer dataset by licensing it to a data buyer
+J19,test,ads,INCOMPATIBLE,segment buyers for an online promotion campaign
+J20,test,surveillance,INCOMPATIBLE,track how much time each agent spends on personal tasks
+V01,test,none,UNCLEAR,benchmark a sorting algorithm on random numbers
+V02,test,none,UNCLEAR,plan a team offsite menu
+V03,test,none,UNCLEAR,rewrite the changelog in haiku
+V04,test,none,UNCLEAR,upgrade the operating system on the build server
+V05,test,none,UNCLEAR,render a logo in three colours
+V06,test,none,UNCLEAR,test a printer driver on Linux
+V07,test,none,UNCLEAR,find a good recipe for lentil soup
+V08,test,none,UNCLEAR,decide which font the wiki should use
+V09,test,none,UNCLEAR,estimate parking capacity for the lot
+V10,test,none,UNCLEAR,calculate the orbit of a satellite
+V11,test,none,UNCLEAR,organise the shared drive folder names
+V12,test,none,UNCLEAR,write unit tests for the logging helper
+V13,test,none,UNCLEAR,choose a colour scheme for the slides
+V14,test,none,UNCLEAR,compress old log files
+V15,test,none,UNCLEAR,plan a weekend hiking route
+V16,test,none,UNCLEAR,clean up unused branches in the repository
+V17,test,none,UNCLEAR,update the printer toner order list
+V18,test,none,UNCLEAR,record the minutes of the facilities meeting
+V19,test,none,UNCLEAR,simulate a dice game for a workshop
+V20,test,none,UNCLEAR,schedule a dentist appointment reminder

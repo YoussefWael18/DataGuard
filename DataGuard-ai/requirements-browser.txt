@@ -1,0 +1,3 @@
+# Real-browser dashboard tests (tests/browser). Uses a system Chrome/Chromium; no browser download is needed
+# when one is installed. Without a local Chrome the browser tests are skipped and reported as skipped.
+playwright==1.66.1

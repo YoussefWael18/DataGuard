@@ -1,0 +1,31 @@
+bundle,phrase,label
+customer_support,how fast do we answer incoming messages,response-time analysis
+customer_support,average days a request stays unresolved,resolution-time analysis
+customer_support,rate how pleased people are with our help,customer-satisfaction reporting
+customer_support,overview of support department metrics,support analytics
+customer_support,send tailored promotions based on browsing,advertising targeting
+customer_support,license customer contact lists to other companies,selling customer profiles
+customer_support,watch what time staff log off each day,employee surveillance
+customer_support,go kart track rental prices,NONE
+customer_support,cat food brands comparison,NONE
+customer_support,shorten the time it takes to close cases,resolution-time analysis
+customer_support,how quickly agents reply to emails,response-time analysis
+customer_support,customer feedback rating summary,customer-satisfaction reporting
+customer_support,helpdesk volume overview,support analytics
+customer_support,display ads to shoppers who visited the site,advertising targeting
+customer_support,tracking individual employee activity minute by minute,employee surveillance
+customer_support,rainfall totals in March,NONE
+customer_support,sell the list of our premium clients,selling customer profiles
+customer_support,customers happiness index by quarter,customer-satisfaction reporting
+customer_support,time between submission and first acknowledgement,response-time analysis
+customer_support,music festival lineup,NONE
+penguins,distribution of body weight among species,body-size analysis
+penguins,field research on penguin feeding behaviour,ecological research
+penguins,measurement summary of bills and flippers,morphometric reporting
+penguins,promote penguin plush toys with targeted ads,advertising targeting
+penguins,comparing sizes of penguins across colonies,body-size analysis
+penguins,heavy metal concert schedule,NONE
+penguins,ecological monitoring of colony breeding success,ecological research
+penguins,morphometric measurements table for a paper,morphometric reporting
+penguins,beach holiday deals,NONE
+penguins,advertising penguin tours to tourists,advertising targeting

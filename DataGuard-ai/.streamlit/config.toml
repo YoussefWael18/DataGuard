@@ -1,0 +1,44 @@
+# DataGuard dashboard settings.
+# headless = false: with headless = true, Streamlit looks up this machine's external IP at startup
+# (checkip.amazonaws.com). Disabling headless mode avoids that lookup, so the dashboard makes no outbound
+# requests of its own. Usage statistics are also turned off.
+[server]
+maxUploadSize = 50
+headless = false
+enableStaticServing = true   # serves dashboard/static (the two bundled fonts); nothing is fetched from the network
+
+[browser]
+gatherUsageStats = false
+
+# DataGuard AI theme: void black, blue and green. Amber and red only mean "needs a person" and "not allowed".
+# The same tokens are used in dashboard/ui.py, dashboard/charts.py and pipeline_component/src/styles.css.
+[theme]
+base = "dark"
+primaryColor = "#35D392"
+backgroundColor = "#050709"
+secondaryBackgroundColor = "#0C1218"
+textColor = "#E9EFF6"
+borderColor = "#263341"
+linkColor = "#58A6FF"
+baseRadius = "medium"
+showWidgetBorder = true
+showSidebarBorder = true
+font = "Archivo, sans-serif"
+headingFont = "Archivo, sans-serif"
+codeFont = "'Plex Mono', monospace"
+dataframeBorderColor = "#263341"
+dataframeHeaderBackgroundColor = "#141C25"
+
+[[theme.fontFaces]]
+family = "Archivo"
+url = "app/static/archivo.woff2"
+weight = "100 900"
+
+[[theme.fontFaces]]
+family = "Plex Mono"
+url = "app/static/plex-mono.woff2"
+weight = 500
+
+[theme.sidebar]
+backgroundColor = "#090D12"
+secondaryBackgroundColor = "#141C25"
